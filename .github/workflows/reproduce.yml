@@ -32,3 +32,19 @@ jobs:
           lake env lean lean/EpistemicArchive.lean | tee /tmp/lean-audit.txt
           ! grep -nE '(^|[^[:alnum:]_])(sorry|admit|axiom)([^[:alnum:]_]|$)' lean/EpistemicArchive.lean
           ! grep -E 'sorryAx|declaration uses .sorry.' /tmp/lean-audit.txt
+  independent:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python experiments/independent.py
+      - run: python -m pip install cairosvg==2.7.1
+      - run: python experiments/render_figures.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: independent-results-and-png-figures
+          path: |
+            data/independent-results.json
+            figures/png/

@@ -41,3 +41,11 @@ The old chart values and recomputed rank recurrence are stored separately. The r
 | 7 | 0.365 | 0.364961 | 0.388 | 0.387594 | 0.389 | 0.389096 |
 
 The computations use finite exhaustive cases or double-precision arithmetic as specified. Case counts overlap across checks; do not aggregate them into a count of theorems verified. Full proofs of Phases V–XI, XIII–XIV, XVII–XIX and analytic PDE claims remain outstanding where not explicitly reproduced. The preceding source archive contains unreviewed claims and is immutable. No original execution scripts were recovered.
+
+## Observed formal verification
+
+See [Lean verification](lean-verification.md) for the ten successfully compiled statements, their axiom dependencies, and the successful CI run. This supersedes the earlier provisional proof-candidate status for those exact statements only.
+
+## Additional independent reproduction
+
+`experiments/independent.py` adds exact rational checks of parity risk, full-sample parity identification, finite partition contraction, symmetric measurement ratio, adaptive reference design, and instrument-first decision trees. Its execution status is recorded in GitHub Actions; historical results remain unchanged if a reproduction differs.

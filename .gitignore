@@ -2,3 +2,5 @@
 lake-manifest.json
 __pycache__/
 *.pyc
+figures/png/
+data/independent-results.json
