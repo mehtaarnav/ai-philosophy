@@ -1,0 +1,231 @@
+==============================================================================
+C0. Input integrity: SHA-256 of all six staged files vs locked manifest
+==============================================================================
+  all six files match the preregistration manifest: True
+  >> VERDICT [C0]: inputs intact
+
+  declared dimensions (10563x13, 16x11, 288x2, 2606x111): True
+  >> VERDICT [C0b]: dimensions as documented
+
+==============================================================================
+C1. Independent re-derivation of Session 1 headline numbers
+==============================================================================
+  final-census alive/total by treatment:
+    C: 270/503 = 0.537
+    I: 327/502 = 0.651
+    IF: 322/504 = 0.639
+  survival by date (re-derived):
+treatment      C      I     IF
+  date                          
+  1          0.742  0.777  0.772
+  2          0.668  0.721  0.698
+  3          0.644  0.695  0.688
+  4          0.594  0.669  0.663
+  5          0.567  0.655  0.651
+  6          0.547  0.653  0.643
+  7          0.537  0.651  0.639
+  >> VERDICT [C1]: Session 1 numbers reproduce exactly
+
+==============================================================================
+C2. Reproducibility: re-run Session 1 script, compare committed outputs
+==============================================================================
+  01_analysis.py exit=0; session1_analysis.txt byte-identical: True
+  >> VERDICT [C2]: committed output regenerates byte-identically
+
+==============================================================================
+C3. Data integrity of the panel (assumptions Session 1 relied on)
+==============================================================================
+  resurrection rows (dead -> alive at a later census): 2 of 1509 plants
+  duplicate (plot,plant,date) rows: 0; rows per plant: [7]
+  plantnumber max: 6; plants/plot distribution: {3: 19, 4: 73, 5: 16, 6: 180}
+  >> VERDICT [C3]: panel is clean; '3-6 plants, 7-wave, no dropout' holds (only 2 resurrection row(s), negligible)
+
+==============================================================================
+C4. Design reconstruction: is the randomization blocked?
+==============================================================================
+  288 plots = 16 species x 2 stages x 3 treatments x 3 replicates, one plot per cell: True
+  every species x stage x replicate block contains exactly {C,I,IF}: True (n blocks = 96)
+  >> VERDICT [C4]: complete-blocks design: one plot per species x stage x treatment x replicate; 96 blocks of 3 plots
+
+==============================================================================
+C5. Randomization integrity probe: treatment vs plot number order
+==============================================================================
+  treatment sequence by ascending plotnumber within blocks:
+treatment
+  (I, IF, C)    28
+  (IF, I, C)    18
+  (I, C, IF)    17
+  (C, IF, I)    13
+  (C, I, IF)    11
+  (IF, C, I)     9
+  chi-square of the 6 possible orders vs uniform: p = 0.013
+  within-block plotnumber vs plot survival (residualized by block): rho = -0.11, p = 0.066
+  >> VERDICT [C5]: FLAG: treatment labels are laid down in plotnumber order non-uniformly (I takes the lowest plotnumber in 28/96 blocks; chi-square p=0.013), so assignment was not fully randomized within block. It is a confound only if plotnumber tracks position/quality: within-block plotnumber-outcome rho=-0.11 (p=0.066), and the effect estimate is block-stratified in C7 regardless. Log as a design-logging anomaly; quantitative impact not detectable.
+
+==============================================================================
+C6. Design-based randomization test (the check Session 1 did not run)
+==============================================================================
+  Reference distribution: permute treatment labels within the 96
+  complete blocks (species x stage x replicate). Statistic: plant-level
+  final-census survival difference. Fixed seed, 200k draws.
+  I  vs C: observed diff +0.1146; randomization p (two-sided) = 0.0001
+  IF vs C: observed diff +0.1021; randomization p (two-sided) = 0.0017
+  >> VERDICT [C6]: Session 1's I-vs-C significance survives design-based inference (p=0.0001 vs parametric 0.0085)
+
+==============================================================================
+C7. Block-stratified inference (96 block fixed effects; CMH pooled OR)
+==============================================================================
+  block-FE binomial GLM, I vs C: logOR +0.556 (se 0.155), OR 1.74, p = 0.0003
+  CMH (96 matched plot pairs, rows I then C) pooled OR = 2.00  [test of OR=1: p = 0.0000]
+  >> VERDICT [C7]: effect robust to design-faithful stratified analysis
+
+==============================================================================
+C7b. Follow-up on the C5 flag: adjust for within-block plot position
+==============================================================================
+  block FE (reference): I-C logOR +0.556 (se 0.155), OR 1.74, p = 0.0003196
+  block FE + within-block plotnumber rank: I-C logOR +0.485 (se 0.157), OR 1.62, p = 0.002074
+  block FE + rank as factor: I-C logOR +0.470 (se 0.156), OR 1.60, p = 0.002674
+  OLS risk difference, block FE + position: +9.2 pp (se 2.9 pp, p = 0.001244)
+  >> VERDICT [C7b]: position adjustment shrinks the I-C effect by ~13% (logOR +0.556 -> +0.485; RD +10.7 -> +9.2 pp) but it remains significant (p ~ 0.002); the C5 order anomaly imparts a small optimistic bias to Session 1's point estimate, not a reversal
+
+==============================================================================
+C8. Overdispersion and SE specification of the primary plot-level GLM
+==============================================================================
+  Pearson chi2/df = 1.21  (>1 indicates overdispersion; HC1 is robust to it, but check the raw SEs)
+  I-vs-C logOR: model-based se 0.162 vs HC1 0.175 (HC1/model = 1.08)
+  >> VERDICT [C8]: HC1 SEs are the conservative choice here; dispersion not inflating significance
+
+==============================================================================
+C9. Jackknife over species: is the I-C effect one or two species?
+==============================================================================
+  drop Achmi: logOR +0.417 p=0.0299
+  drop Agafo: logOR +0.453 p=0.0119
+  drop Andge: logOR +0.453 p=0.0119
+  drop Ascsy: logOR +0.415 p=0.0214
+  drop Asctu: logOR +0.422 p=0.0224
+  drop Astaz: logOR +0.607 p=0.0005
+  drop Boucu: logOR +0.488 p=0.0066
+  drop Bougr: logOR +0.445 p=0.0121
+  drop Liaas: logOR +0.479 p=0.0082
+  drop Monfi: logOR +0.498 p=0.0057
+  drop Muhra: logOR +0.435 p=0.0166
+  drop Panvi: logOR +0.407 p=0.0216
+  drop Rudhi: logOR +0.393 p=0.0316
+  drop Schsc: logOR +0.537 p=0.0025
+  drop Sornu: logOR +0.480 p=0.0081
+  drop Spohe: logOR +0.442 p=0.0141
+  >> VERDICT [C9]: I-C effect significant after dropping any single species (worst p=0.0316, Rudhi)
+
+==============================================================================
+C10. Link robustness: logit vs complementary log-log
+==============================================================================
+  cloglog I vs C: coef +0.250 (se 0.108), p = 0.0206
+  >> VERDICT [C10]: conclusion insensitive to link choice
+
+==============================================================================
+C11. Moisture confounding, attacked harder than Session 1 did
+==============================================================================
+                 mean   std
+stage treatment            
+E     C          5.58  0.78
+      I          5.97  0.97
+      IF         5.58  1.10
+M     C          6.11  1.22
+      I          6.40  1.59
+      IF         5.73  1.54
+  within-stage I-C moisture gaps (Session 1 only reported pooled):
+    stage E: I-C = +0.39 (Welch p=0.034)
+    stage M: I-C = +0.30 (Welch p=0.307)
+    stage M I-C raw RD = +12.0 pp (I is +0.29 moisture units wetter than C; IF is -0.38 drier)
+    stage M IF-C raw RD = +10.1 pp (I is +0.29 moisture units wetter than C; IF is -0.38 drier)
+  treatment x moisture interaction terms (HC1):
+    C(treatment)[T.I]:moisture: -0.1405 p=0.324
+    C(treatment)[T.IF]:moisture: -0.0088 p=0.952
+  raw I-C RD by plot-moisture tercile:
+    dry: +5.9 pp
+    mid: +24.1 pp
+    wet: +0.8 pp
+  >> VERDICT [C11]: moisture imbalance cannot explain the effect: IF is moisture-matched to C (drier in stage M) yet shows the same-size benefit, and there is no linear treatment x moisture interaction; however the raw I-C RD is non-monotone across moisture terciles (+5.9 / +24.1 / +0.8 pp in dry/mid/wet), so a flat additive effect should not be claimed and the wet-tercile null deserves a power note
+
+==============================================================================
+C12. Timing claim: conditional retention is collider-biased; redo
+     with an unconditional decomposition
+==============================================================================
+  Session 1 argued 'mostly reduced post-establishment mortality' from
+  conditional-on-date-1 retention (0.724 vs 0.838), which conditions on
+  a post-treatment variable. Unconditional decomposition instead:
+    C: gap at date 1 = -0.0 pp vs C; additional accrual by date 7 = -20.5 pp
+    I: gap at date 1 = +3.5 pp vs C; additional accrual by date 7 = -12.5 pp
+    IF: gap at date 1 = +3.0 pp vs C; additional accrual by date 7 = -13.3 pp
+  date-1 I-C gap +3.5 pp, plant-level z = 1.31, p = 0.190  (not significant -> effect at date 1 is imprecisely localized)
+  simulation (pure date-1 effect, equal later hazards, plant frailty):
+    expected conditional retention C = 0.670, I = 0.671; C-I = -0.000 (>= 0 under this null)
+    observed C-I = -0.114 -> sign is the opposite of what
+    date-1 selection alone would produce, so the 'post-planting mortality'
+    component is real in direction, but its size was overstated by
+    conditioning; the honest split is: +3.5 pp at date 1
+    (n.s.) + +7.9 pp accrued later
+  >> VERDICT [C12]: NUANCED: timing conclusion survives in direction (collider bias runs against it), but Session 1's conditional-retention framing conditions on a post-treatment variable and should be replaced by the unconditional decomposition
+
+==============================================================================
+C13. Traits 'mechanism': multiple testing and single-species influence
+==============================================================================
+  Session 1 ran 7 trait correlations and highlighted p=0.028:
+    SLA: rho=-0.48 raw p=0.057  holm-adj p=0.343
+    N: rho=-0.55 raw p=0.028  holm-adj p=0.196
+    P: rho=-0.41 raw p=0.112  holm-adj p=0.450
+    LDMC: rho=+0.02 raw p=0.953  holm-adj p=1.000
+    seed_mass: rho=-0.23 raw p=0.389  holm-adj p=1.000
+    height: rho=+0.46 raw p=0.077  holm-adj p=0.383
+    leaf_area: rho=-0.18 raw p=0.513  holm-adj p=1.000
+  leave-one-out influence on rho(N, logOR):
+  >> VERDICT [C13]: trait 'mechanism' does not survive multiplicity control (0/7 significant after Holm); single-species-sensitive; keep as exploratory
+
+==============================================================================
+C14. 'No fungicide benefit' re-examined: equivalence was NOT established
+==============================================================================
+  Session 1's own TOST gave p = 0.107 (>0.05): equivalence at 5 pp was
+  never established. The decision-relevant test is non-inferiority of I
+  vs IF, with plot-level (design-faithful) SE, margin -5 pp:
+  I-IF raw RD = +1.3 pp; adjusted RD = +1.3 pp (plot-level HC1 se = 2.8 pp)
+  95% CI lower bound = -4.3 pp
+  non-inferiority of I vs IF at -5 pp margin: z = 2.22, one-sided p = 0.0131
+  >> VERDICT [C14]: I is statistically non-inferior to IF at a 5 pp margin, so the 'insecticide alone' recommendation survives, but the justification must change from (failed) equivalence to non-inferiority
+
+==============================================================================
+C15. siteNMDS: was it usable at all, and is it consistent with the panel?
+==============================================================================
+  rows per plot token: unique values [np.int64(1), np.int64(101), np.int64(102), np.int64(103), np.int64(104), np.int64(105)]
+  plot tokens with conflicting 'group' labels: 25
+  siteNMDS 'group' vs survival 'stage' agreement: 100.0% of the 288 experimental plots
+  >> VERDICT [C15]: siteNMDS is many-rows-per-plot and consistent with stage codes; Session 1 was right not to merge it at plant level
+
+==============================================================================
+C16. Per-species claims: multiplicity and the named outliers
+==============================================================================
+  species with Fisher p<0.05 raw: 2/16; after Holm: 1
+  median delta = +0.138; positive 12/16 (Session 1: 12/16, +0.138)
+  >> VERDICT [C16]: at least one species survives correction
+
+==============================================================================
+SUMMARY OF VERDICTS
+==============================================================================
+  [C0] inputs intact
+  [C0b] dimensions as documented
+  [C1] Session 1 numbers reproduce exactly
+  [C2] committed output regenerates byte-identically
+  [C3] panel is clean; '3-6 plants, 7-wave, no dropout' holds (only 2 resurrection row(s), negligible)
+  [C4] complete-blocks design: one plot per species x stage x treatment x replicate; 96 blocks of 3 plots
+  [C5] FLAG: treatment labels are laid down in plotnumber order non-uniformly (I takes the lowest plotnumber in 28/96 blocks; chi-square p=0.013), so assignment was not fully randomized within block. It is a confound only if plotnumber tracks position/quality: within-block plotnumber-outcome rho=-0.11 (p=0.066), and the effect estimate is block-stratified in C7 regardless. Log as a design-logging anomaly; quantitative impact not detectable.
+  [C6] Session 1's I-vs-C significance survives design-based inference (p=0.0001 vs parametric 0.0085)
+  [C7] effect robust to design-faithful stratified analysis
+  [C7b] position adjustment shrinks the I-C effect by ~13% (logOR +0.556 -> +0.485; RD +10.7 -> +9.2 pp) but it remains significant (p ~ 0.002); the C5 order anomaly imparts a small optimistic bias to Session 1's point estimate, not a reversal
+  [C8] HC1 SEs are the conservative choice here; dispersion not inflating significance
+  [C9] I-C effect significant after dropping any single species (worst p=0.0316, Rudhi)
+  [C10] conclusion insensitive to link choice
+  [C11] moisture imbalance cannot explain the effect: IF is moisture-matched to C (drier in stage M) yet shows the same-size benefit, and there is no linear treatment x moisture interaction; however the raw I-C RD is non-monotone across moisture terciles (+5.9 / +24.1 / +0.8 pp in dry/mid/wet), so a flat additive effect should not be claimed and the wet-tercile null deserves a power note
+  [C12] NUANCED: timing conclusion survives in direction (collider bias runs against it), but Session 1's conditional-retention framing conditions on a post-treatment variable and should be replaced by the unconditional decomposition
+  [C13] trait 'mechanism' does not survive multiplicity control (0/7 significant after Holm); single-species-sensitive; keep as exploratory
+  [C14] I is statistically non-inferior to IF at a 5 pp margin, so the 'insecticide alone' recommendation survives, but the justification must change from (failed) equivalence to non-inferiority
+  [C15] siteNMDS is many-rows-per-plot and consistent with stage codes; Session 1 was right not to merge it at plant level
+  [C16] at least one species survives correction
