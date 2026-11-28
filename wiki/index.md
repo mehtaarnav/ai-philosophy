@@ -4,10 +4,11 @@ Start here at every new research session. This is the maintained synthesis, not 
 
 ## Research navigation
 - [Current state](current-state.md) — active question, blockers, stopping/reopening criteria.
-- [Claim register](claims.md) — C01–C15 with evidence scope.
+- [Claim register](claims.md) — C01–C17 with evidence scope.
 - [Contradictions and dead ends](contradictions.md) — failures and superseded interpretations.
 - [Verification and specification](verification-and-specification.md) — proof correctness versus adequacy of what is checked.
 - [Identifiability](identifiability.md) — detection, diagnosis, fallible references and unavailable evidence.
+- [Detection value](detection-value.md) — architecture-relative decision value of detection without identification.
 - [Epistemic memory](epistemic-memory.md) — archives, revision and recovery.
 - [Experimental invention](experimental-invention.md) — new instruments, epistemic actions and search.
 - [Normative autonomy](normative-autonomy.md) — self-revision of standards and the missing normative bridge.

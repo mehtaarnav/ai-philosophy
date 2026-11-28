@@ -1,0 +1,70 @@
+{
+  "model": "detection-value-v1",
+  "exact": true,
+  "likelihood_equivalent_alternatives": true,
+  "full_information_value": "22/5",
+  "1/2": {
+    "cost_e1": "1/2",
+    "A1_with_d": "23/10",
+    "A1_without_d": "23/10",
+    "Vdet_A1": "0",
+    "A2_with_d": "4067/1250",
+    "A2_without_d": "3",
+    "Vdet_A2": "317/1250",
+    "A3_with_d": "987/250",
+    "A3_without_d": "39/10",
+    "Vdet_A3": "6/125",
+    "Vdet_coupling_A3_minus_A2": "-257/1250",
+    "buy_always_value": "39/10"
+  },
+  "1": {
+    "cost_e1": "1",
+    "A1_with_d": "23/10",
+    "A1_without_d": "23/10",
+    "Vdet_A1": "0",
+    "A2_with_d": "4067/1250",
+    "A2_without_d": "3",
+    "Vdet_A2": "317/1250",
+    "A3_with_d": "442/125",
+    "A3_without_d": "17/5",
+    "Vdet_A3": "17/125",
+    "Vdet_coupling_A3_minus_A2": "-147/1250",
+    "buy_always_value": "17/5"
+  },
+  "2": {
+    "cost_e1": "2",
+    "A1_with_d": "23/10",
+    "A1_without_d": "23/10",
+    "Vdet_A1": "0",
+    "A2_with_d": "4067/1250",
+    "A2_without_d": "3",
+    "Vdet_A2": "317/1250",
+    "A3_with_d": "4067/1250",
+    "A3_without_d": "3",
+    "Vdet_A3": "317/1250",
+    "Vdet_coupling_A3_minus_A2": "0",
+    "buy_always_value": "12/5"
+  },
+  "4": {
+    "cost_e1": "4",
+    "A1_with_d": "23/10",
+    "A1_without_d": "23/10",
+    "Vdet_A1": "0",
+    "A2_with_d": "4067/1250",
+    "A2_without_d": "3",
+    "Vdet_A2": "317/1250",
+    "A3_with_d": "4067/1250",
+    "A3_without_d": "3",
+    "Vdet_A3": "317/1250",
+    "Vdet_coupling_A3_minus_A2": "0",
+    "buy_always_value": "2/5"
+  },
+  "bruteforce_crosscheck_cost1": {
+    "A2_with_d_bruteforce": "4067/1250",
+    "A2_with_d_backind": "4067/1250",
+    "A3_with_d_bruteforce": "442/125",
+    "A3_with_d_backind": "442/125",
+    "A3_without_d_bruteforce": "17/5",
+    "A3_without_d_backind": "17/5"
+  }
+}

@@ -46,3 +46,9 @@ Evidence status and originality are independent. Lean status applies only to the
 
 ## C15
 **Provenance and physical identifiability in the published HEA discovery gate.** Pooled gate reproduced; matched R=0.1 fails, R=0.7 passes; phase dummy exactly equals one source dummy, so unrestricted source effects confound phase coefficient. Paris slopes and thresholds do not identify rate scale/life. Executed independent data audit; no prospective validation, no claim the authors asserted a causal phase effect. [Audit](../raw/2026-11-28-schema-residual-audit.md), [results](../data/hea-provenance-audit.json).
+
+## C16
+**Architecture-relative value of detection without identification.** A statistic with constant law over the agent's represented payoff-relevant states has exactly zero decision value (posterior-invariance proof, exact verification); for composite-aware agents its value is the spread of continuation values (317/1250 in the Phase XX model); for acquisition-capable agents the marginal value is strictly smaller at low acquisition cost (substitution, model-level). Ingredients classical; trichotomy and substitution direction not found in a 2026-11-28 literature scan. Not a foundational result. [Phase XX](../research/phase-xx.md), [detection value](detection-value.md), [data](../data/detection-value-results.json).
+
+## C17
+**Conjecture refuted: detection–acquisition complementarity.** The exact finite-model computation refuted the natural conjecture that detection and acquisition rights are complements; the coupling term is negative at cheap acquisition and zero when the option is unused, robust across a payoff variant where identity is payoff-relevant. Computationally checked, model-specific; sign not proved universal. [Phase XX](../research/phase-xx.md), [sweeps](../data/detection-value-sweeps.json).

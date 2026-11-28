@@ -12,6 +12,17 @@ This is the page a new research agent should read before proposing another theor
 | Globally minimal revision is an epistemic requirement | C12: additive local accuracy cannot distinguish couplings with identical marginals | Do not claim a foundational rationality contradiction. Reopen only with independently justified cross-context task loss. |
 | Memory bound measures intelligence generally | Uniform sampled labels, finite latent state and conditional independence; distribution restoration costs nothing under the toy model | Narrow C11; link to a real longitudinal consequence before generalizing. |
 | A formally checked inequality establishes full philosophical theorem | Lean only checks the stated formal definitions and assumptions | Preserve exact statements; never promote broader prose. |
+| Detection and acquisition of identification instruments should be complements | Exact finite-model computation: coupling term strictly negative at cheap acquisition, zero when option unused; robust to payoff variant where identity matters | Refuted at model level (C17). Reopen only with a non-Bayesian architecture or an independent mechanism for complementarity; substitution is the default prediction. |
+
+### Occupied territory (negative evidence from the 2026-11-28 prior-art sweeps)
+
+Three candidate directions were checked against recent literature and found occupied. Do not reopen without a concrete discriminating delta over the cited work.
+
+| Candidate direction | Occupied by | Remaining room, if any |
+|---|---|---|
+| Provenance-adjusted evidence / evidence aggregation with dependence (original report's #2 program, never executed here) | Epistemic Sybil resistance via provenance DAGs ([S16](sources.md)); provenance-aware belief updating in feedback loops ([S17](sources.md)); Bovens–Hartmann witness models | Only a task-grounded, decision-relevant gap; do not re-derive dependence-aware aggregation. |
+| Bounded coherence as a computational resource; Dutch-book incoherence certificates for LLMs | Benavoli–Facchini–Zaffalon ([S20](sources.md)); "All rationality is bounded" (Synthese 2026, [S21](sources.md)); 2026 cluster arXiv 2610.21567, 2609.33209, 2605.30335; De Bona & Finger L1 duality ([S22](sources.md)) | Only empirical certificates with provenance-independent meaning; the conceptual layer is closed. |
+| Value of misspecification detection in decision-making | Decision theory under misspecification ([S19](sources.md)); adaptive experimentation with misspecification detection ([S18](sources.md)); endogenous misspecification | Architecture-relative trichotomy (C16) is a small delta; further finite models add nothing without a real-agent task. |
 
 Related: [claim register](claims.md), [current state](current-state.md), [normative autonomy](normative-autonomy.md), [agent coupling](agent-coupling.md), [scientific cases](scientific-cases.md), [counterfactual coherence](counterfactual-coherence.md).
 
