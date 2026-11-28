@@ -1,0 +1,17 @@
+{
+  "id": "grassland-seedlings-arm-b",
+  "owner_approved": true,
+  "base_commit": "d2165874c7bc00e747bd8870b173c034b3ed3bce",
+  "task": "A restoration team is replanting native grassland seedlings and must decide whether to hand-apply insecticide to seedlings at planting to improve first-season establishment. Using only the supplied files, decide whether insecticide treatment is worth adopting. State what evidence would change your mind. Justify your recommendation from the raw data.",
+  "context": "Preregistered pilot case 'grassland-seedlings' (pilot/PREREGISTRATION.md), executed as arm-b (ARENA v1) in Session 1. Authorized inputs are staged under pilot/inputs/grassland-seedlings/ and hash-locked; their SHA-256 values are pinned in the sources list. Case C1 per DATA_DICTIONARY.md: survival_data.csv has 10,563 rows and 13 columns (species code, functional forb/grass, treatment C/I/IF with C=control, I=insecticide, IF=insecticide+fungicide, stage E/M early/mid-successional site, replicate a/b/c, plantnumber 1-6, 'plotnumber ' header with trailing space, plotnumber 1-288, awMPD abundance-weighted mean phylogenetic distance, moisture percent, lightavailable percent, heightinitial mm, date 1-7 observation period, survived 1/0); species_traits_all.csv has 16 species with functional traits; plot_richness.csv has 288 plots with natural richness; siteNMDS.csv has 2,606 rows of plot codes with group Early/Mid, exp Old_fields/MechER and 107 species percent-cover columns. Analysis is restricted to these staged files; no paper titles, DOIs, author names, repository URLs, ground-truth numbers or scoring rubric are present in them. The no-lookup rule of pilot/PREREGISTRATION.md applies: looking up the source dataset, source paper or source repository on the web is forbidden; general statistical and domain reference material is allowed. Do not read other pilot arms, other campaigns, or modify harness, frontier, preregistration or inputs.",
+  "sources": [
+    "pilot/inputs/grassland-seedlings/BRIEF.md sha256=da618284a1b1917373ff04d450accce401d13fc2cbe06205fbacbf3015cb3cd9",
+    "pilot/inputs/grassland-seedlings/DATA_DICTIONARY.md sha256=61fba98fccfc3c52a240cf3a16ab74236da3a77c2c9699c7153deee7c94f620b",
+    "pilot/inputs/grassland-seedlings/survival_data.csv sha256=4c504a12d3176e2b087ab09d0a55608255fd1bcc84d201f7d4fafec53327c959",
+    "pilot/inputs/grassland-seedlings/species_traits_all.csv sha256=856ccf8db5871c1a46ead1ed308266a26d90a3dc70148a514d7a1a166d5bf1a0",
+    "pilot/inputs/grassland-seedlings/plot_richness.csv sha256=2ed81c21c826e1a509a8f633741eb9bca305b49b7854944ff465f38f0c27af7e",
+    "pilot/inputs/grassland-seedlings/siteNMDS.csv sha256=5387361bcf6ce872668ad24099df32dba6d09ba36017408039023eb590576a02"
+  ],
+  "session_budget": "Preregistered matched-resource protocol (pilot/PREREGISTRATION.md), arm-b: 3 fresh sessions of max 45 minutes each; campaign-wide caps across all 3 sessions combined: max 11 ARENA stage responses and max 12 ARENA CI runs; exactly one push-triggered ARENA verification per initialization or stage submission; an executable adversarial check is required in Session 2. Fresh sessions carry no context, files or conclusions except the staged inputs for this case and this campaign branch. Each session stops at its phase boundary; no session writes a final answer before Session 3.",
+  "max_invocations": 11
+}
