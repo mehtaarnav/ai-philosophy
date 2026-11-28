@@ -1,0 +1,15 @@
+{
+  "id": "maize-sterilization-arm-b",
+  "owner_approved": true,
+  "base_commit": "d2165874c7bc00e747bd8870b173c034b3ed3bce",
+  "task": "Standardize one seed-sterilization protocol for work with synthetic microbial communities, to be used across all maize lines in the supplied files. Using only the supplied files, recommend a single protocol and state the expected germination and contamination outcome for that protocol, with numbers computed from the files.",
+  "context": "Authorized inputs are the four staged files under pilot/inputs/maize-sterilization/ at the base commit: BRIEF.md, DATA_DICTIONARY.md, Experiment_1.xlsx, Experiment_2.xlsx. SHA-256 of each is pinned in pilot/PREREGISTRATION.md at the base commit. Experiment_1.xlsx: sheets 'B73 Short', 'B73 Long', 'SB Short', 'SB Long' each holding three stacked blocks (No Alteration, Fungicide, Pre Soak) with a 6x12 Germination grid and a 6x12 Fungal Growth grid per block, cell values 1/0 as numbers; 'Sheet5' holds two blocks (B73 Untreated, Sugar Bun Untreated) in the same grid layout. Experiment_2.xlsx: sheet 'Sheet1', one block per seed source x genotype (sources CL21, CL22, GH21/22, MX21/22; genotypes B73, Mo17, B73 x Mo17, Mo17 x B73), each block with a 4x6 Germinated grid and a 4x6 Contaminated grid, cell values '1'/'0' stored as text. Units are counts of seeds (wells). No hidden rubric is provided.",
+  "sources": [
+    "pilot/inputs/maize-sterilization/BRIEF.md @ d2165874c7bc00e747bd8870b173c034b3ed3bce (sha256 ea9b9e0ea4457ac581345f2fe42a8bdfe0c94d358a57f714e203fddf1aea8114)",
+    "pilot/inputs/maize-sterilization/DATA_DICTIONARY.md @ d2165874c7bc00e747bd8870b173c034b3ed3bce (sha256 66dae14c219ccf3c0701c7428677781f153c1d5aad87a810197ad8b03c6c3f47)",
+    "pilot/inputs/maize-sterilization/Experiment_1.xlsx @ d2165874c7bc00e747bd8870b173c034b3ed3bce (sha256 38153da43bb97f20cf2eab41ddc3fc4fd8a696d7a118a8edfde3c062438a5d20)",
+    "pilot/inputs/maize-sterilization/Experiment_2.xlsx @ d2165874c7bc00e747bd8870b173c034b3ed3bce (sha256 63dc00648bb408b234a17478f8b326b0542e81341fc3cba8ea45a5ab435c1208)"
+  ],
+  "session_budget": "Owner-locked matched-resource protocol (pilot/PREREGISTRATION.md at base commit): 3 fresh sessions, max 45 minutes each, campaign-wide caps of 11 ARENA stage responses and 12 ARENA CI runs, adversarial executable check required in session 2. This branch runs the ARENA v1 arm (arm-b).",
+  "max_invocations": 11
+}
