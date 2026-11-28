@@ -1,5 +1,14 @@
 # Phase XXII — Narrow investigation: does Taste-Bench distinguish judgment from fortune?
 
+**CORRECTION (Phase XXIII): the below-chance argument in this document (21.0% < 25% at
+more-work ⟹ anti-signal) is INVALID as stated.** The 25% reference assumes presentation
+independence, which the both-orders design gives no reason to expect; the assumption-free
+identification interval is p̄ ∈ [b, (1+b)/2] and a zero-signal stable agent can score
+b = 1/2. See [Phase XXIII](phase-xxiii.md), [C20](../wiki/claims.md#c20) and the corrected
+[identification analysis](../raw/2026-11-28-taste-identification.md). The construct/label
+mismatch, hindsight-only validation and reliability/validity conflation findings stand.
+The document below is preserved as originally written.
+
 Directive: a narrowly scoped investigation of "The Tasteful Agent: Measuring and Improving
 Taste in Long-Horizon Tasks" (arXiv 2609.25804, v2; code github.com/wbopan/tastebench; dataset
 wenbopan/taste-bench, gated). Central question: whether its evaluation methodology

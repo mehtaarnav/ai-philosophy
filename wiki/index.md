@@ -4,8 +4,8 @@ Start here at every new research session. This is the maintained synthesis, not 
 
 ## Research navigation
 - [Current state](current-state.md) — active question, blockers, stopping/reopening criteria.
-- [Claim register](claims.md) — C01–C15, C18 with evidence scope; two claim numbers are reserved by the open detection-value PR.
-- [Claim register](claims.md) — C01–C17 with evidence scope.
+- [Claim register](claims.md) — C01–C20 with evidence scope.
+- [Phase XXIII](../research/phase-xxiii.md) — reconciliation of Phases XX–XXII, exact identification limits (C20), R1–R4 decomposition of C13, positive account with falsifiable consequences K1–K4.
 - [Contradictions and dead ends](contradictions.md) — failures and superseded interpretations.
 - [Verification and specification](verification-and-specification.md) — proof correctness versus adequacy of what is checked.
 - [Identifiability](identifiability.md) — detection, diagnosis, fallible references and unavailable evidence.
