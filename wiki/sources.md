@@ -5,8 +5,8 @@
 - R02 [Conversation archive](../research-archive/AI_Philosophy_Research_Chat_Archive.txt); phases II–XV reconstructed, later text detailed, not exact full transcript.
 - R03 [Phase inventory](../research/INDEX.md); historical summaries and scope.
 - R04 [Numerical results](../data/reproduction-results.json), [independent results](../data/independent-results.json), [audit](../audit/STATUS.md), [Lean verification](../audit/lean-verification.md). Executed prior reproduction, limited to exact checks.
-- R05 [Recovered verification coupling notes](../raw/2026-11-28-verification-coupling-notes.md); reconstruction, not verbatim. Original package verification_coupling_audit.zip SHA256 40f290bc364c585ff155f68d834081288e26aa0f83aa4e81603ce4281111d73f.
-- R06 [Recovered counterfactual coherence report](../raw/2026-11-28-counterfactual-coherence.md); text of original report from conversation file. Original package counterfactual_coherence.zip SHA256 521220002eb3021bca35d7d6c0fa7149b0c6aec714ae0d4b5f3a715f83e7586c.
+- R05 [Recovered verification coupling notes](../raw/2026-11-28-verification-coupling-notes.md); reconstruction, not verbatim. Original package [verification_coupling_audit.zip](../raw/verification_coupling_audit.zip) SHA256 40f290bc364c585ff155f68d834081288e26aa0f83aa4e81603ce4281111d73f.
+- R06 [Recovered counterfactual coherence report](../raw/2026-11-28-counterfactual-coherence.md); text of original report from conversation file. Original package [counterfactual_coherence.zip](../raw/counterfactual_coherence.zip) SHA256 521220002eb3021bca35d7d6c0fa7149b0c6aec714ae0d4b5f3a715f83e7586c.
 - R07 [Historical URL inventory](../literature/archived-urls.md), [original report sources](../literature/original-report-sources.md), [targeted checks](../literature/verified-core.md). Link lists, not all sources independently verified.
 
 ## External references and relevance

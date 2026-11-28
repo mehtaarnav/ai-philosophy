@@ -5,6 +5,7 @@ Do not revise the contents of source snapshots after ingestion; corrections belo
 New material:
 - [Verification coupling notes](2026-11-28-verification-coupling-notes.md): dated reconstruction from the conversation.
 - [Counterfactual coherence report](2026-11-28-counterfactual-coherence.md): recoverable research README from the latest computational package, copied as text.
+- [Original verification coupling package](verification_coupling_audit.zip) and [original counterfactual coherence package](counterfactual_coherence.zip): byte-identical ZIPs delivered during the two research sessions. Each contains executed Python source; the latter also contains the report and results JSON. Both Git blob SHA-1s were matched against local originals before linking.
 - Original package hashes and source locations are in the [source register](../wiki/sources.md).
 
 External papers are linked rather than copied; their content is not assumed to be locally archived. Never silently conflate a citation with access to its complete text.

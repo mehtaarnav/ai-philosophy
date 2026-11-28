@@ -8,3 +8,6 @@ Identified the unresolved bridge between a finite mathematical objective and an 
 
 ## [2026-11-28] lint | Initial structural checks
 Initial ingest performs local target existence, wiki index coverage and claim reference checks before committing. Further semantic lint requires reading sources and reassessing claims; a structural pass is not epistemic validation.
+
+## [2026-11-28] ingest | Preserve original recent experiment bundles
+Both original ZIPs were transferred as binary Git blobs, with exact SHA-1 object matches against the local files. Verification coupling: ac5dab6ab9c6d3db89c7fb48e84195835cba0297. Counterfactual coherence: af5ccbc2040a619870ff73fd36538d5c7ca0339e. This preserves scripts and recorded data without claiming fresh research execution.
