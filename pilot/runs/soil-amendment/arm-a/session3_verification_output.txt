@@ -1,0 +1,105 @@
+## 0. Input integrity (preregistered SHA-256 manifest)
+  BRIEF.md                 MATCH
+  DATA_DICTIONARY.md       MATCH
+  supplementary_data.xlsx  MATCH
+
+==============================================================================
+CORRECTION 1: Control row off the % scale -> present mg/kg only; verify PAH-series exactness
+------------------------------------------------------------------------------
+treatment      Control  PAH_only  PAH_10%-Leaf  PAH_30%-Leaf  PAH_70%-Leaf
+timepoint_day                                                             
+1                11.71    100.81        100.69        100.48        100.80
+7                 1.72     59.69         44.67         47.50         40.13
+14                1.10     58.22         24.83         50.58         30.71
+28                2.36     52.92         11.88         36.40         17.20
+56                0.52     45.03          4.14         15.02         19.44
+  Control         implied initial: min=64.18 max=217.00 span=152.82 mg/kg
+  PAH_10%-Leaf    implied initial: min=100.80 max=100.80 span=0.00 mg/kg
+  PAH_30%-Leaf    implied initial: min=100.80 max=100.80 span=0.00 mg/kg
+  PAH_70%-Leaf    implied initial: min=100.80 max=100.80 span=0.00 mg/kg
+  PAH_only        implied initial: min=101.45 max=102.38 span=0.93 mg/kg
+  Control remains day 1 = 11.7063, day 56 = 0.5188; removal from day-1 remains = 95.57% (reported % column says 99.49%)
+
+==============================================================================
+CORRECTION 2: Endpoint ordering: corrected statement + Monte-Carlo robustness (same seed as S2)
+------------------------------------------------------------------------------
+  day-56 remains mg/kg: Control=0.52, PAH_only=45.03, PAH_10%-Leaf=4.14, PAH_30%-Leaf=15.02, PAH_70%-Leaf=19.44
+  10% vs 30% remains ratio: 3.63x
+  CV=20%: P(10% remains best amended) = 1.000; P(best amended beats PAH_only) = 1.0000
+
+==============================================================================
+CORRECTION 3: Pseudomonadaceae restated per-sample; Pseudomonas removed as 10%-specific evidence
+------------------------------------------------------------------------------
+  Pseudomonadaceae (B005) nonzero samples:
+    Control        : no nonzero counts; median relabund 0.0000
+    PAH_only       : no nonzero counts; median relabund 0.0000
+    PAH_10%-Leaf   : 3AD7(d7)=4345, 3AD14(d14)=3574, 3AD28(d28)=6638, 3AD56(d56)=5751; median relabund 0.2597
+    PAH_30%-Leaf   : 4AD28(d28)=242, 4AD56(d56)=130; median relabund 0.0000
+    PAH_70%-Leaf   : no nonzero counts; median relabund 0.0000
+  Enterobacteriaceae (B001) nonzero samples:
+    Control        : no nonzero counts; median relabund 0.0000
+    PAH_only       : no nonzero counts; median relabund 0.0000
+    PAH_10%-Leaf   : 3AD1(d1)=2515, 3AD7(d7)=3479, 3AD14(d14)=2096, 3AD28(d28)=2008, 3AD56(d56)=915; median relabund 0.1350
+    PAH_30%-Leaf   : 4AD1(d1)=2493, 4AD7(d7)=2736, 4AD14(d14)=1714, 4AD28(d28)=1541, 4AD56(d56)=511; median relabund 0.0683
+    PAH_70%-Leaf   : 5AD7(d7)=169, 5AD14(d14)=310; median relabund 0.0000
+  Pseudomonas (B004) nonzero samples:
+    Control        : 1AD1(d1)=117, 1AD7(d7)=66, 1AD14(d14)=38, 1AD28(d28)=60, 1AD56(d56)=26; median relabund 0.0286
+    PAH_only       : 2AD1(d1)=248, 2AD7(d7)=187, 2AD14(d14)=144, 2AD28(d28)=152, 2AD56(d56)=132; median relabund 0.0534
+    PAH_10%-Leaf   : 3AD1(d1)=12815, 3AD7(d7)=3860, 3AD14(d14)=2658, 3AD28(d28)=790, 3AD56(d56)=584; median relabund 0.1931
+    PAH_30%-Leaf   : 4AD1(d1)=17731, 4AD7(d7)=4684, 4AD14(d14)=3132, 4AD28(d28)=2539, 4AD56(d56)=1106; median relabund 0.1249
+    PAH_70%-Leaf   : 5AD1(d1)=163, 5AD7(d7)=16681, 5AD14(d14)=12178, 5AD28(d28)=7725, 5AD56(d56)=4457; median relabund 0.3577
+
+==============================================================================
+CORRECTION 4: Bacterial Shannon: transient mid-incubation peak at 10%, endpoint below PAH_only
+------------------------------------------------------------------------------
+treatment      Control  PAH_only  PAH_10%-Leaf  PAH_30%-Leaf  PAH_70%-Leaf
+timepoint_day                                                             
+1                 1.58      1.54          1.24          0.90          1.47
+7                 1.51      1.57          2.10          2.14          1.08
+14                1.48      1.69          2.15          2.30          1.97
+28                1.62      1.74          1.94          2.32          1.99
+56                1.60      1.77          1.73          2.08          2.09
+  bacterial features behind every Shannon value: 20 (pre-filtered candidate set Bacterial_Taxonomy_Final)
+
+==============================================================================
+CORRECTION 5: Depth audit: corrected caveat (deepest libraries are in the 70% arm)
+------------------------------------------------------------------------------
+           filtered_feature_count_sum     treatment  timepoint_day
+sample_id                                                         
+5AD14                           29907  PAH_70%-Leaf             14
+5AD7                            29889  PAH_70%-Leaf              7
+4AD14                           25083  PAH_30%-Leaf             14
+  filtered_feature_count_sum range: 1483-29907 (median 12231)
+  Sequence_QC bacterial filtered_reads range: 25482-56047 (median 38569)
+  Spearman(Shannon, filtered_reads) rho = -0.091
+  day-56 endpoint Shannon: 10% = 1.73 vs PAH_only = 1.77
+
+==============================================================================
+CORRECTION 6: Fungal yeast-like combined means, both sample sets (label fix)
+------------------------------------------------------------------------------
+  guild categories counted: ['Environmental yeast-like', 'Yeast-like saprotroph']; n_features=8
+  25-sample audit set (incl. 3AD1 count-1 artifact): Control=0.125, PAH_only=0.103, PAH_10%-Leaf=0.582, PAH_30%-Leaf=0.960, PAH_70%-Leaf=0.703
+  24-sample analysis set (3AD1 excluded): Control=0.125, PAH_only=0.103, PAH_10%-Leaf=0.478, PAH_30%-Leaf=0.960, PAH_70%-Leaf=0.703
+treatment      Control  PAH_only  PAH_10%-Leaf  PAH_30%-Leaf  PAH_70%-Leaf
+timepoint_day                                                             
+1                0.111     0.083           NaN         0.941         0.254
+7                0.068     0.098         0.633         0.964         0.894
+14               0.193     0.117         0.655         0.976         0.854
+28               0.116     0.117         0.330         0.936         0.861
+56               0.137     0.098         0.295         0.984         0.650
+
+==============================================================================
+CORRECTION 7: Reconciliation sweep: every number quoted by S1 draft / S2 critique
+------------------------------------------------------------------------------
+  [PASS] Rhodococcus medians 0.402 -> 0.048/0.013/0.004
+  [PASS] day-56 removal 95.9/85.1/80.7/56.0
+  [PASS] 10% minus PAH_only at day 56 = +39.9 pp
+  [PASS] cumulative removal 315/252/293 (S2 CHECK 9)
+  [PASS] 30% reversal +3.07 mg/kg (+6.5%)
+  [PASS] 70% reversal +2.24 mg/kg (+13.0%)
+  [PASS] orphan row AL-Rem: legacy PAH_100%-Leaf, day 28, fully excluded
+  [PASS] n=1 per cell: biological_replicate == 3 for all 25 samples
+  [PASS] 3AD1 bacterial filtered_feature_count_sum = 19,266 (S1 real, S2 confirmed)
+  [PASS] 3AD1 fungal filtered_reads = 3 vs S1 'total count 1' (feature-level count after denoising/chimera removal)
+  [PASS] 3AD1 fungal feature-count total = 1 (S1's number, from count sheet)
+  11/11 reconciliation checks pass
