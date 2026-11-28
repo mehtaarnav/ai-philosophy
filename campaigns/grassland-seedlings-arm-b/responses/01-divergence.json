@@ -1,0 +1,29 @@
+{
+  "packet_id": "6443e45958e33e97fe953a3e2e5b8637681f66cffa54502f824214e36dcf656e",
+  "answer": {
+    "hypotheses": [
+      {
+        "id": "H1",
+        "claim": "Hand-applied insecticide at planting genuinely improves first-season seedling establishment by suppressing invertebrate herbivory, with an approximately uniform benefit across the 16 species, both successional stages, and the observed moisture/light gradient. The raw data are consistent with this: final-period (date 7) survival is 0.537 under control (n=503 plants) versus 0.651 under insecticide (n=502) and 0.639 under insecticide+fungicide (n=504), a +11.5 point (21% relative) difference that appears at the first observation and persists across dates 1-7.",
+        "prediction": "If H1 is true, the survival advantage of insecticide over control should (a) remain positive when inference is correctly clustered at the treatment randomization level (plot, n=48 plots per treatment-stage cell), (b) show no strong species-by-treatment reversal (sign consistency in most species), and (c) be indistinguishable between I and IF, since fungicide targets a different enemy class.",
+        "next_action": "Test the effect with plot-level cluster inference: compute per-plot final-survival means, run Welch tests C vs I and C vs IF within each stage, plus a plot-level permutation test (randomize treatment labels within stage) as a design-faithful check of the plant-level contrast."
+      },
+      {
+        "id": "H2",
+        "claim": "The apparent insecticide benefit is substantially or wholly an artifact of pseudo-replication and heterogeneous species responses, not a uniform treatment effect: treatment is randomized at plot level (1 species per plot, 48 plots per treatment-stage cell), so the n=503 vs 502 plant-level comparison overstates the effective sample size, and species-level responses are strongly heterogeneous (date-7 plant-level C-vs-I differences range from about +0.44 for Achmi to -0.28 for Schsc), so a handful of species could produce the aggregate difference.",
+        "prediction": "If H2 is true, plot-level clustered inference (the design-correct unit) will not reach conventional significance (|t| < 2 at ~48 plots per arm per stage), and the sign of the species-level effect will be negative or null for a substantial minority of species; any pooled plant-level test will be misleading.",
+        "next_action": "Quantify the design effect: compare plant-level vs plot-level test statistics directly, count sign-consistent species, and run a stage-stratified plot-level permutation test; report both clustered and naive results side by side."
+      },
+      {
+        "id": "H3",
+        "claim": "Any insecticide effect is conditional (moderated) rather than uniform: the benefit concentrates in species or plots with specific competitive/defense context \u2014 measurable via functional traits (SLA, seed mass, height from species_traits_all.csv), initial seedling height, light availability, and awMPD \u2014 while fungicide adds nothing beyond insecticide (final survival I 0.651 vs IF 0.639 suggests the relevant enemy class is insects, not pathogens). Under H3, blanket adoption is the wrong decision rule; targeted use on high-benefit species/contexts is the correct one.",
+        "prediction": "If H3 is true, a treatment-by-covariate interaction (treatment x SLA or x initial height or x light) will explain more of the survival variance than the treatment main effect, and the species-level effect sizes will correlate with functional traits across the 16 species.",
+        "next_action": "Fit the treatment main effect against treatment-by-covariate contrasts using plot-level summaries; compute rank correlation between species-level C-vs-I differences and SLA/seed_mass/height from species_traits_all.csv."
+      }
+    ]
+  },
+  "session": {
+    "runtime": "Mistral Vibe Code (model zai-glm-5-3-flash-vibe-free)",
+    "usage": "Session 1 of 3; ~11 min wall-clock of the 45-minute limit; no paid API calls; analysis restricted to staged pilot/inputs/grassland-seedlings files; no source-paper or source-repository lookups"
+  }
+}
