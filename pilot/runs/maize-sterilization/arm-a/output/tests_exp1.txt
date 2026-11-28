@@ -1,0 +1,25 @@
+Experiment 1 — exact 2x2 tests (Short vs Long within treatment)
+
+[No Alteration / pooled] germination Short 102/144 vs Long 79/144: Fisher p=0.0072, risk diff +0.160 (Newcombe +0.048..+0.266)
+[No Alteration / pooled] fungal     Short 63/144 vs Long 38/144: Fisher p=0.0029, risk diff +0.174 (Newcombe +0.063..+0.278)
+[No Alteration / B73] germination Short 31/72 vs Long 18/72: Fisher p=0.0343, risk diff +0.181 (Newcombe +0.026..+0.324)
+[No Alteration / B73] fungal     Short 55/72 vs Long 36/72: Fisher p=0.0017, risk diff +0.264 (Newcombe +0.107..+0.404)
+[No Alteration / SB] germination Short 71/72 vs Long 61/72: Fisher p=0.0045, risk diff +0.139 (Newcombe +0.050..+0.240)
+[No Alteration / SB] fungal     Short 8/72 vs Long 2/72: Fisher p=0.0971, risk diff +0.083 (Newcombe -0.003..+0.179)
+[Fungicide / pooled] germination Short 98/144 vs Long 76/144: Fisher p=0.0112, risk diff +0.153 (Newcombe +0.040..+0.260)
+[Fungicide / pooled] fungal     Short 31/144 vs Long 26/144: Fisher p=0.5544, risk diff +0.035 (Newcombe -0.058..+0.127)
+[Fungicide / B73] germination Short 26/72 vs Long 23/72: Fisher p=0.7252, risk diff +0.042 (Newcombe -0.111..+0.192)
+[Fungicide / B73] fungal     Short 31/72 vs Long 25/72: Fisher p=0.3928, risk diff +0.083 (Newcombe -0.075..+0.236)
+[Fungicide / SB] germination Short 72/72 vs Long 53/72: Fisher p=0.0000, risk diff +0.264 (Newcombe +0.162..+0.376)
+[Fungicide / SB] fungal     Short 0/72 vs Long 1/72: Fisher p=1.0000, risk diff -0.014 (Newcombe -0.075..+0.038)
+[Pre Soak / pooled] germination Short 63/144 vs Long 58/144: Fisher p=0.6331, risk diff +0.035 (Newcombe -0.078..+0.147)
+[Pre Soak / pooled] fungal     Short 116/144 vs Long 40/144: Fisher p=0.0000, risk diff +0.528 (Newcombe +0.421..+0.615)
+[Pre Soak / B73] germination Short 20/72 vs Long 9/72: Fisher p=0.0365, risk diff +0.153 (Newcombe +0.021..+0.279)
+[Pre Soak / B73] fungal     Short 64/72 vs Long 25/72: Fisher p=0.0000, risk diff +0.542 (Newcombe +0.394..+0.655)
+[Pre Soak / SB] germination Short 43/72 vs Long 49/72: Fisher p=0.3858, risk diff -0.083 (Newcombe -0.234..+0.072)
+[Pre Soak / SB] fungal     Short 52/72 vs Long 15/72: Fisher p=0.0000, risk diff +0.514 (Newcombe +0.358..+0.633)
+
+Plate-level homogeneity check (per-rep rates within each Exp1 cell)
+
+  max per-plate count spread across all 24 cells: 11/24
+

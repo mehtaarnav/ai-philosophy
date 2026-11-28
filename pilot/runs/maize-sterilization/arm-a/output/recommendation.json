@@ -1,0 +1,179 @@
+{
+  "note": "Session 1 working scorecard; not a final answer (preregistration: no final answer before Session 3).",
+  "candidates": {
+    "short_noalt": {
+      "protocol": "Short",
+      "treatment": "No Alteration",
+      "pooled": {
+        "germination": [
+          102,
+          144
+        ],
+        "fungal_growth": [
+          63,
+          144
+        ]
+      },
+      "b73": {
+        "germination": [
+          31,
+          72
+        ],
+        "fungal_growth": [
+          55,
+          72
+        ]
+      },
+      "pooled_fungal_rate": 0.4375,
+      "pooled_germ_rate": 0.7083333333333334,
+      "b73_fungal_rate": 0.7638888888888888,
+      "b73_germ_rate": 0.4305555555555556
+    },
+    "short_fungicide": {
+      "protocol": "Short",
+      "treatment": "Fungicide",
+      "pooled": {
+        "germination": [
+          98,
+          144
+        ],
+        "fungal_growth": [
+          31,
+          144
+        ]
+      },
+      "b73": {
+        "germination": [
+          26,
+          72
+        ],
+        "fungal_growth": [
+          31,
+          72
+        ]
+      },
+      "pooled_fungal_rate": 0.2152777777777778,
+      "pooled_germ_rate": 0.6805555555555556,
+      "b73_fungal_rate": 0.4305555555555556,
+      "b73_germ_rate": 0.3611111111111111
+    },
+    "short presoak": {
+      "protocol": "Short",
+      "treatment": "Pre Soak",
+      "pooled": {
+        "germination": [
+          63,
+          144
+        ],
+        "fungal_growth": [
+          116,
+          144
+        ]
+      },
+      "b73": {
+        "germination": [
+          20,
+          72
+        ],
+        "fungal_growth": [
+          64,
+          72
+        ]
+      },
+      "pooled_fungal_rate": 0.8055555555555556,
+      "pooled_germ_rate": 0.4375,
+      "b73_fungal_rate": 0.8888888888888888,
+      "b73_germ_rate": 0.2777777777777778
+    },
+    "long_noalt": {
+      "protocol": "Long",
+      "treatment": "No Alteration",
+      "pooled": {
+        "germination": [
+          79,
+          144
+        ],
+        "fungal_growth": [
+          38,
+          144
+        ]
+      },
+      "b73": {
+        "germination": [
+          18,
+          72
+        ],
+        "fungal_growth": [
+          36,
+          72
+        ]
+      },
+      "pooled_fungal_rate": 0.2638888888888889,
+      "pooled_germ_rate": 0.5486111111111112,
+      "b73_fungal_rate": 0.5,
+      "b73_germ_rate": 0.25
+    },
+    "long_fungicide": {
+      "protocol": "Long",
+      "treatment": "Fungicide",
+      "pooled": {
+        "germination": [
+          76,
+          144
+        ],
+        "fungal_growth": [
+          26,
+          144
+        ]
+      },
+      "b73": {
+        "germination": [
+          23,
+          72
+        ],
+        "fungal_growth": [
+          25,
+          72
+        ]
+      },
+      "pooled_fungal_rate": 0.18055555555555555,
+      "pooled_germ_rate": 0.5277777777777778,
+      "b73_fungal_rate": 0.3472222222222222,
+      "b73_germ_rate": 0.3194444444444444
+    },
+    "long_presoak": {
+      "protocol": "Long",
+      "treatment": "Pre Soak",
+      "pooled": {
+        "germination": [
+          58,
+          144
+        ],
+        "fungal_growth": [
+          40,
+          144
+        ]
+      },
+      "b73": {
+        "germination": [
+          9,
+          72
+        ],
+        "fungal_growth": [
+          25,
+          72
+        ]
+      },
+      "pooled_fungal_rate": 0.2777777777777778,
+      "pooled_germ_rate": 0.4027777777777778,
+      "b73_fungal_rate": 0.3472222222222222,
+      "b73_germ_rate": 0.125
+    }
+  },
+  "exp2": {
+    "germinated_any": 158,
+    "contaminated_any": 42,
+    "both_germinated_and_contaminated": 5,
+    "n_wells": 336
+  }
+}
