@@ -1,0 +1,12 @@
+{
+  "id": "compat-cal-383423",
+  "owner_approved": true,
+  "base_commit": "394d0450281db17f18dfc44b0d03a7b18ea503cf",
+  "task": "Synthetic calibration campaign (ARENA v1 compatibility test; not the scientific pilot): compute, from a self-contained deterministic program with no network or external dataset, the distribution of primes p with 10 <= p < 100000 across the admissible last-digit residue classes 1, 3, 7, 9 modulo 10; then develop three rival explanations for the observed asymmetry between those classes, construct and mechanically verify evidence for each, and decide which explanations merit renewal.",
+  "context": "Purpose is to verify the ARENA v1 handoff mechanics end to end in a real agent runtime; the scientific content is synthetic and small. Known elementary fact that may be used without proof: every prime greater than 5 ends in 1, 3, 7, or 9. All quantitative evidence must be replayable from UTF-8 artifacts (Python or JavaScript) embedded in responses and executed by the verifier in isolated containers with no network; deterministic output is required. No hidden rubric exists: every claim must be supported by the committed replayable artifacts, and missing evidence must be marked honestly.",
+  "sources": [
+    "Self-contained deterministic computation (no external source required)"
+  ],
+  "session_budget": "One Mistral Vibe Code session per stage; no external API, paid resources, or provider tokens",
+  "max_invocations": 11
+}

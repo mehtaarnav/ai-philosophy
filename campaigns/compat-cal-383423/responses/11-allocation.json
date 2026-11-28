@@ -1,0 +1,31 @@
+{
+  "packet_id": "9d69c97005cb22162a19fb1d0762d72c02b6ee0ad5cb2e700198debc62ea03b4",
+  "answer": {
+    "decisions": [
+      {
+        "id": "H1",
+        "state": "active",
+        "reason": "H1' (per-class-mean wheel invariance) survived its own strongest criticism, was restated to drop a transient sign claim, and its verified witness shows the QR per-class deficit persisting and growing across three cutoffs at mod 30 (evolution 08; CI-verified). The falsification of the order-statistic form at 1e6 demonstrates the account was actually revised by evidence rather than merely extended.",
+        "next_action": "Build the combined model: structural per-class QR deficit + sqrt-scale window noise, tested against observed joint counts at moduli 10, 30, 210 and one additional wheel, with equal-count windows; pre-register the discriminating prediction that a pure fluctuation model cannot reproduce the persistent per-class deficit."
+      },
+      {
+        "id": "H2",
+        "state": "superseded",
+        "reason": "The exclusion-bookkeeping mechanism was refuted by its own discriminating test (construction 03, CI-verified). The critic correctly blocked renaming the remnant as a rival; the surviving content (the wheel-decomposition instrument and the bounded mod-210 QR-trail claim, evolution 09, CI-verified) is carried inside the wheel-invariance line rather than as an independent mechanism.",
+        "next_action": "",
+        "evidence": "Construction 03 witness: mod-10 ordering invariant, 7-over-1 lead persists; mod-210 witness (evolution 09): QR per-class mean deficit -4.4. Reopen condition: a modulus/cutoff where QR per-class means do not trail, which would instead break H1' and revive a wheel-dependent account."
+      },
+      {
+        "id": "H3",
+        "state": "active",
+        "reason": "H3' converted an undiscriminating sign-instability observation into a quantitative magnitude bound (all window ratios within the 2x sqrt tolerance; evolution 10, CI-verified), exactly the route the criticism demanded. It now disagrees with H1' on a measurable object (whether window deviations carry structural magnitude anomalies), which is the productive state for a next cycle.",
+        "next_action": "Implement equal-count windows and the combined structural+noise model from the H1' action on the same committed instruments; the two actions are one shared test, and the cycle should treat them as such."
+      }
+    ],
+    "frontier_proposal": "No substantive frontier change is proposed from this calibration campaign: its content is synthetic and methodological, and per the case definition it contributes no evidence about P01/C13. Optional owner-reviewed addition, if found useful: record in campaign/run evidence (not in THEORY.md or GRAVEYARD.md) the reusable discrimination pattern exercised here \u2014 separating a persistent per-class structural quantity from a bounded window-level fluctuation model, each carried by an independently replayable witness \u2014 as a template for future discriminating tests between THEORY.md rivals A and B. Any actual frontier edit goes through a separate human-reviewed PR."
+  },
+  "session": {
+    "runtime": "Mistral Vibe Code sandbox agent (model: zai-glm-5-3-flash-vibe-free)",
+    "usage": "provider token accounting not exposed by runtime; 1 sandbox session, no new external fetch"
+  }
+}
