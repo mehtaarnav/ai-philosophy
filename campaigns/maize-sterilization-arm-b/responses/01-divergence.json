@@ -1,0 +1,29 @@
+{
+  "packet_id": "0ba76067bfae3031c932c17b9aa7681dfc3b0cd217cae7d9e796d3eb70cb0d71",
+  "answer": {
+    "hypotheses": [
+      {
+        "id": "H1",
+        "claim": "Agent choice is the operative variable: a fungicide treatment is the correct standardized protocol, because across both genotypes and both exposure durations it yields the highest rate of germinated-and-uncontaminated wells in Experiment_1 (171/288 = 59.4%) versus No Alteration (153/288 = 53.1%), Pre Soak (74/288 = 25.7%), and the untreated controls (0/144 = 0%; both controls are 72/72 fungus-positive). Fungicide cuts pooled fungal incidence from 101/288 = 35.1% (No Alteration) to 57/288 = 19.8% while costing little germination (174/288 = 60.4% vs 181/288 = 62.8%).",
+        "prediction": "If the agent (not exposure duration or seed stock) is what matters, fungicide should reduce fungal incidence relative to No Alteration within every genotype x duration cell, and the pooled germination cost of fungicide versus No Alteration should stay small (within ~7 percentage points). Observed so far: fungal incidence fungicide vs no-alteration is 31/72 vs 55/72 (B73 Short), 25/72 vs 36/72 (B73 Long), 0/72 vs 8/72 (SB Short), 1/72 vs 2/72 (SB Long): reduced in all four cells; pooled germination 174/288 vs 181/288 is a 2.4-point gap.",
+        "next_action": "Construction H1: compute per-cell and pooled joint outcomes (germinated AND fungus-free) for every treatment with a replayable witness over embedded grid fixtures, and state the standardized recommendation with expected germination and contamination numbers."
+      },
+      {
+        "id": "H2",
+        "claim": "Seed stock, not protocol, is the dominant determinant of both outcomes, so any single-protocol recommendation must be genotype-conditioned to be honest: Sugar Bun germinates at 53-72/72 under every non-soak condition (untreated control 69/72 = 95.8%) while B73 never exceeds 42/72 (58.3%) anywhere including its untreated control (42/72); and in Experiment_2, run under one uniform handling condition, contamination clusters entirely by seed source (CL21 pooled 16/96 = 16.7%, CL22 pooled 26/96 = 27.1%, GH21/22 0/48 = 0%, MX21/22 0/96 = 0%), with per-block extremes CL22 B73 x Mo17 9/24 vs 0/24 in all six GH21/22 and MX21/22 blocks.",
+        "prediction": "If seed stock dominates, the genotype/seed-source main effect should dwarf the treatment main effect and a genotype x treatment interaction should be present. Observed so far: B73 vs SB germination under No Alteration is (31+18)/144 = 34.0% vs (71+61)/144 = 91.7%, a 57.7-point gap, while the largest treatment effect within a genotype is SB Short fungicide 72/72 vs pre-soak 43/72 (40.3 points); within B73 the total treatment spread is only 26-9 = 17/72 = 23.6 points.",
+        "next_action": "Construction H2: quantify the genotype/seed-source main effect and the treatment x genotype interaction, including per-seed-source contamination in Experiment_2, and derive the genotype-conditioned expected outcomes for the recommended protocol."
+      },
+      {
+        "id": "H3",
+        "claim": "Exposure duration is the operative variable, not agent identity: within each agent the Short condition never loses on germinated-and-clean wells (fungicide Short 95/144 = 66.0% vs Long 76/144 = 52.8%; no-alteration Short 79/144 = 54.9% vs Long 74/144 = 51.4%), and for Sugar Bun the drop from Short to Long fungicide (72/72 = 100% to 53/72 = 73.6% germination) is far larger than the fungal difference between agents at Short (0/72 fungicide vs 8/72 no-alteration). The correct standardization is therefore the shortest effective exposure, and Pre Soak should be rejected because soaking alone raises fungal incidence (pooled 156/288 = 54.2%) while depressing germination (121/288 = 42.0%).",
+        "prediction": "If duration dominates, Short should beat or tie Long on germinated-and-clean wells within every agent x genotype cell. Observed so far: B73 fungicide Short 23 vs Long 23 (tie), SB fungicide Short 72 vs Long 53, B73 no-alteration Short 16 vs Long 15, SB no-alteration Short 63 vs Long 59: Short never loses, and the largest gap is the fungicide SB cell (19/72 = 26.4 points).",
+        "next_action": "Construction H3: run a duration-stratified analysis (Short vs Long within each agent x genotype cell, sign and magnitude), test whether Long buys any contamination reduction that offsets its germination loss, and identify which protocol the duration-first view recommends."
+      }
+    ]
+  },
+  "session": {
+    "runtime": "Mistral Vibe Code session 1 (maize-sterilization arm-b)",
+    "usage": "elapsed ~5 min of 45; ARENA CI runs used so far: 1 of 12 campaign-wide; stage responses committed so far: 1 of 11"
+  }
+}
