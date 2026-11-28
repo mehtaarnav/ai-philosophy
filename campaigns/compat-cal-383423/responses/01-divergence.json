@@ -1,0 +1,29 @@
+{
+  "packet_id": "5069c21ccf81b3d446b240825150504f17d16512c64488cc6ff99349131110e9",
+  "answer": {
+    "hypotheses": [
+      {
+        "id": "H1",
+        "claim": "Structural residue bias: the asymmetry (counts 1:2387, 3:2401, 7:2410, 9:2390 for 10 <= p < 100000, computed by a sieve in this session) reflects a genuine arithmetic bias \u2014 classes 3 and 7 are quadratic non-residues mod 10 while 1 and 9 are residues, and non-residue classes lead, as in Chebyshev's prime-number-race phenomenon.",
+        "prediction": "The signed lead of non-residues over residues (pi(x;10,3)+pi(x;10,7) minus pi(x;10,1)+pi(x;10,9)) stays positive at every cutoff tested and its relative size decays roughly like 1/sqrt(x) rather than vanishing outright.",
+        "next_action": "Construct a replayable witness computing the four counts and the aggregated non-residue lead at several cutoffs (1e3..1e5), with per-cutoff output so the sign-stability prediction is mechanically checkable in the verifier."
+      },
+      {
+        "id": "H2",
+        "claim": "Small-prime exclusion artifact: the asymmetry is produced by which small primes are excluded by the sieve itself \u2014 the primes 3 and 7 are removed from the residue classes they would otherwise populate, and wheel structure mod 30 (not quadratic-residue structure) determines which classes lose more composites; the 'bias' is bookkeeping, not arithmetic depth.",
+        "prediction": "Recounting primes in the reduced residue system mod 30 (classes coprime to 30) with explicit tracking of excluded small-prime contributions changes the ordering of the four mod-10 classes or removes the 7-over-1 lead; the mod-10 and mod-30 pictures disagree.",
+        "next_action": "Construct a witness that recomputes counts both mod 10 and mod 30 with the same sieve, and reports whether the class ordering is invariant under the finer wheel."
+      },
+      {
+        "id": "H3",
+        "claim": "Bounded-window fluctuation: the four classes are exchangeable and the observed ordering (7 > 3 > 9 > 1) is a single draw from near-symmetric fluctuations whose scale at x=1e5 (on the order of tens of counts) is comparable to the observed spread (23 counts between 7 and 1); no structural bias exists at these scales.",
+        "prediction": "Across dyadic sub-windows [10,100), [100,1000), ... the sign of the difference pi(x;10,7)-pi(x;10,1) changes at least once, i.e. the ordering is not sign-stable across scales within the measured range.",
+        "next_action": "Construct a witness computing per-decade counts and the 7-vs-1 signed difference per window, reporting any sign change."
+      }
+    ]
+  },
+  "session": {
+    "runtime": "Mistral Vibe Code sandbox agent (model: zai-glm-5-3-flash-vibe-free)",
+    "usage": "provider token accounting not exposed by runtime; 1 sandbox session, one local deterministic sieve computation, no external API or paid resource"
+  }
+}
