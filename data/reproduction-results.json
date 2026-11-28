@@ -94,7 +94,7 @@
       "id": "fourier-truncation",
       "cases": 16785408,
       "result": "PASS",
-      "detail": "Numerical stable algebraic conjugate evaluation; max absolute error vs archived rounded values 4.5548832439124e-7. Does not prove endpoint divergence."
+      "detail": "Numerical stable algebraic conjugate evaluation; max absolute error vs archived rounded values 4.5549e-7. Does not prove endpoint divergence."
     }
   ],
   "data": {

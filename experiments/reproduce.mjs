@@ -179,7 +179,7 @@ function runReproduction(){
   data.fourier_reported=old;
   const discrepancy=Math.max(...data.fourier_norm.flatMap((r,i)=>r.slice(1).map((v,j)=>Math.abs(v-old[i][j+1]))));
   assert(discrepancy<.00015,"Fourier published values differ");
-  record("fourier-truncation",(4097**2)-1,"Numerical stable algebraic conjugate evaluation; max absolute error vs archived rounded values "+discrepancy+". Does not prove endpoint divergence.");
+  record("fourier-truncation",(4097**2)-1,"Numerical stable algebraic conjugate evaluation; max absolute error vs archived rounded values "+discrepancy.toExponential(4)+". Does not prove endpoint divergence.");
   return {checks,data};
 }
 const result=runReproduction();

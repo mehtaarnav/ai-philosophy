@@ -10,13 +10,25 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
+      - run: cp data/reproduction-results.json /tmp/reproduction-baseline.json
       - run: node experiments/reproduce.mjs
-      - run: git diff --exit-code -- data/reproduction-results.json
+      - run: node experiments/check_snapshot.mjs /tmp/reproduction-baseline.json data/reproduction-results.json
   lean:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: leanprover/lean-action@v1
-      - run: lake env lean lean/EpistemicArchive.lean
-      - name: Reject proof placeholders
-        run: '! grep -nE "^\s*(sorry|admit|axiom)\b" lean/EpistemicArchive.lean'
+      - name: Install Elan
+        run: |
+          curl --fail --silent --show-error --location https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh | sh -s -- -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+      - name: Build pinned Lean project
+        run: |
+          lean --version
+          lake update
+          lake build
+      - name: Verify and audit axioms
+        run: |
+          set -o pipefail
+          lake env lean lean/EpistemicArchive.lean | tee /tmp/lean-audit.txt
+          ! grep -nE '(^|[^[:alnum:]_])(sorry|admit|axiom)([^[:alnum:]_]|$)' lean/EpistemicArchive.lean
+          ! grep -E 'sorryAx|declaration uses .sorry.' /tmp/lean-audit.txt
