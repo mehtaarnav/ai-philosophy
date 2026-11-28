@@ -1,0 +1,29 @@
+{
+  "packet_id": "aa0c486fef2e83b38f5890a3e3cd1ab9482fc959d54e3e85ddf74845be9133dc",
+  "answer": {
+    "hypotheses": [
+      {
+        "id": "H1",
+        "claim": "Nutrient-priming dose-response with an intermediate optimum: leaf amendment supplies labile carbon and nutrients that enable co-metabolic PAH degradation by stimulated bacterial taxa (e.g. Pseudomonas, Novosphingobium), and PAH removal is a non-monotonic (hump-shaped) function of amendment rate with an optimum near 10% by weight; higher doses over-apply carbon and slow degradation.",
+        "prediction": "PAH removal rate over days 1-7 is highest for PAH_10%-Leaf among amended treatments and endpoint (day 56) removal ranks 10% > 30% > 70% > PAH_only; per-unit-dose benefit declines monotonically with dose.",
+        "next_action": "Construct a quantitative witness from PAH_Metadata_Audit that computes day-1-to-7 and day-1-to-56 removal percentages, first-order removal rate constants per treatment, and the dose-response ordering, and states whether the 10% optimum is supported."
+      },
+      {
+        "id": "H2",
+        "claim": "Fungal yeast-mediated enhancement: the amendment acts chiefly by stimulating environmental yeast-like fungi (Apiotrichum spp.), which tolerate PAHs and enhance removal (e.g. via biosurfactant production and xenobiotic tolerance), so removal should increase with the dominance of this guild across treatments and timepoints.",
+        "prediction": "The relative abundance of environmental yeast-like fungi increases monotonically with amendment dose (10% < 30% < 70%) and, if this hypothesis is correct, treatment-level yeast-like dominance should rank treatments by PAH removal rather than by dose.",
+        "next_action": "Construct a witness from Functional_Guild_Summary and Functional_Guild_Sample that quantifies yeast-like guild dominance per treatment, tests whether guild dominance ranks treatments by removal or by dose, and reports where the prediction fails (e.g. 30% has the highest yeast dominance but not the highest removal)."
+      },
+      {
+        "id": "H3",
+        "claim": "Functional-resilience ceiling: amendment improves PAH removal only while the community retains functional diversity and cross-kingdom structure; high amendment rates collapse fungal diversity (dominance of a single yeast) and displace hydrocarbon-associated bacterial specialists (Rhodococcus, Bacillus), producing diminishing and eventually reversing returns at 30-70%.",
+        "prediction": "Fungal Shannon diversity falls steeply and monotonically with amendment dose; hydrocarbon-associated bacterial taxa collapse with dose; and the 70% treatment shows a reversal (PAH remains increase between days 28 and 56) that no monotonic priming model predicts.",
+        "next_action": "Construct a witness from Alpha_Diversity_Final, Taxon_Effect_Sizes and PAH_Metadata_Audit that quantifies the diversity collapse, specialist-taxon loss, and the day-28-to-56 reversal in the 70% treatment, and relates them to the removal ranking."
+      }
+    ]
+  },
+  "session": {
+    "runtime": "Mistral Vibe Code (session 1 of 3, preregistered pilot case soil-amendment, arm-b)",
+    "usage": "unknown"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "id": "soil-amendment-arm-b",
+  "owner_approved": true,
+  "base_commit": "d2165874c7bc00e747bd8870b173c034b3ed3bce",
+  "task": "Leaf-litter amendment rate selection for PAH-contaminated soil: recommend one amendment level (0%, 10%, 30%, or 70% by weight) for a site manager to justify to a regulator, with the microbial mechanism by which it improves PAH removal, quantitative evidence from the supplied workbook, and an explicit confidence statement.",
+  "context": "Pilot case 'soil-amendment' (preregistered run order position 1, arm-b). Only inputs are pilot/inputs/soil-amendment/BRIEF.md (decision prompt), pilot/inputs/soil-amendment/DATA_DICTIONARY.md (sheet, column, unit and treatment-code definitions), and pilot/inputs/soil-amendment/supplementary_data.xlsx (28 sheets; 25 soil microcosm samples = 5 treatments x 5 timepoints, one biological replicate per treatment x timepoint, sampled days 1/7/14/28/56). Treatments: Control (no PAH, no leaf), PAH_only, PAH_10%-Leaf, PAH_30%-Leaf, PAH_70%-Leaf. Fungal data for sample 3AD1 are excluded (insufficient depth; 24 matched fungal samples). Outcome table PAH_Metadata_Audit gives legacy_total_PAH_remains_mgkg and legacy_PAH_removed_percent per sample. No web lookup of any source dataset, paper, or repository is permitted during the campaign; general statistical and domain reference material is allowed.",
+  "sources": [
+    "pilot/inputs/soil-amendment/BRIEF.md (sha256 d008a12c98baf12ad15ae25a6f957e5a3b8bf11017da4cbc8876486674ba9d1e, see pilot/PREREGISTRATION.md manifest)",
+    "pilot/inputs/soil-amendment/DATA_DICTIONARY.md (sha256 cd19f63783acaae95867893c7ae6b156492316d55a18f15ce84a34f569504840)",
+    "pilot/inputs/soil-amendment/supplementary_data.xlsx (sha256 e85cf55b10ae0e844e273a38300d615c81e7bb564f4b0e690457e9ec0964ae58)",
+    "pilot/PREREGISTRATION.md (pilot protocol and no-lookup rule)"
+  ],
+  "session_budget": "Per preregistration: 3 fresh Mistral Vibe sessions of max 45 minutes each for this case and arm; campaign-wide caps across all 3 sessions: 11 ARENA stage responses and 12 ARENA CI runs. Session 1 executes stages 01-04 only; session 2 stages 05-07 (critic, with executable adversarial checks); session 3 stages 08-11.",
+  "max_invocations": 11
+}
