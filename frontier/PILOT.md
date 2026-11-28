@@ -1,0 +1,11 @@
+# Pilot preregistration (draft; not approved)
+
+Purpose: determine whether ARENA improves independently validated constructive output over the pre-ARENA instructions, not whether it produces more audits or text. C13 is the single target. The owner or independent case setter will choose three or four fresh cases, including an adequate-evidence control, outside the worker-visible repository and register them before running anything. No pilot has been executed.
+
+The setter privately establishes reference calculations and acceptable alternatives, pins all input files and records what evidence is accessible to either arm. Do not expose gold answers or the negative-control identity to agents. These suggestions are not a literature audit or confirmed test set; replace contaminated cases before registration.
+
+Baseline = AGENTS.md and wiki at consolidated commit 8e48375044b743337fec146ead808d88a64256b9. ARENA = this implementation. Same model(s), tools, source access, objective and measured resource caps; multiple runs where budget permits. Randomize execution order and use independent fresh contexts. Use the same agreed session-count and elapsed-time budget; track actual tokens, costs and tool use when the external runtime exposes them, otherwise report them as unknown. The handoff enforces accepted stage count, not hidden model invocations or provider tokens. Report noncomparable runs rather than silently substituting budgets.
+
+Blind evaluator receives anonymous outputs with workflow identifiers and incidental formatting removed, but supporting evidence preserved. Independent reproduction of claims where feasible. Score separately (0 absent/incorrect, 1 partial, 2 independently supported): decision relevance; correct diagnosis or recognition of adequate evidence; constructive resolution; source/proof integrity; conceptual explanation and discriminating consequence. Record false-positive deficiency calls on adequate controls. Report individual case scores, paired differences, cost and uncertainty; do not claim statistical generality from 3–4 cases. No self-grading or selection based on observed outcomes.
+
+Owner approval of case IDs, exact inputs, hidden reference rubric, runtime and session/time limits (no paid API) is required before execution. Keep evaluator identities and gold data out of the worker context.
