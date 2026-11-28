@@ -1,0 +1,151 @@
+## 1. PAH removal dose-response (endpoint day 56)
+sample_id    treatment  leaf_pct  legacy_total_PAH_remains_mgkg  legacy_PAH_removed_percent
+    1AD56      Control         0                        0.51875                   99.485367
+    2AD56     PAH_only         0                       45.02800                   56.019345
+    3AD56 PAH_10%-Leaf        10                        4.13625                   95.896577
+    4AD56 PAH_30%-Leaf        30                       15.02125                   85.097966
+    5AD56 PAH_70%-Leaf        70                       19.43750                   80.716766
+
+Best amended treatment at day 56: PAH_10%-Leaf (95.9% removed)
+
+## 2. Removal trajectory (all timepoints, % removed)
+treatment      Control  PAH_only  PAH_10%-Leaf  PAH_30%-Leaf  PAH_70%-Leaf
+timepoint_day                                                             
+1                 88.4       0.6           0.1           0.3           0.0
+7                 97.7      41.3          55.7          52.9          60.2
+14                98.3      42.9          75.4          49.8          69.5
+28                98.9      48.3          88.2          63.9          82.9
+56                99.5      56.0          95.9          85.1          80.7
+
+## 3. Net effect of leaf amendment vs PAH_only (removal % gained at day 56)
+  PAH_10%-Leaf   : +39.9 percentage points vs PAH_only
+  PAH_30%-Leaf   : +29.1 percentage points vs PAH_only
+  PAH_70%-Leaf   : +24.7 percentage points vs PAH_only
+
+## 4. Non-monotonicity / reversals check
+  Control        : monotone non-decreasing removal across all timepoints
+  PAH_only       : monotone non-decreasing removal across all timepoints
+  PAH_10%-Leaf   : monotone non-decreasing removal across all timepoints
+  PAH_30%-Leaf   : removal DECREASED by 3.0 pp between day 7 and day 14
+  PAH_70%-Leaf   : removal DECREASED by 2.2 pp between day 28 and day 56
+
+## 5. Design / replication audit
+              n_samples replicates                days
+treatment                                             
+Control               5        [3]  [1, 7, 14, 28, 56]
+PAH_10%-Leaf          5        [3]  [1, 7, 14, 28, 56]
+PAH_30%-Leaf          5        [3]  [1, 7, 14, 28, 56]
+PAH_70%-Leaf          5        [3]  [1, 7, 14, 28, 56]
+PAH_only              5        [3]  [1, 7, 14, 28, 56]
+  distinct biological_replicate values: [np.int64(3)]
+  => one sequenced replicate per treatment x timepoint (n=1 per cell)
+
+## 6. Fungal sample exclusion (drives Fungal_*_24 sheets)
+sample_id            treatment  timepoint_day  replicate bacteria_status                fungi_status                matched_status
+     3AD1         PAH_10%-Leaf              1          3        included excluded_insufficient_depth excluded_no_valid_fungal_pair
+   AL-Rem legacy PAH_100%-Leaf             28          3        excluded                    excluded                      excluded
+
+## 7. Key bacterial taxa: treatment x day relative abundance
+           Enterobacteriaceae  Pseudomonas  Pseudomonadaceae  Rhodococcus  Novosphingobium  Sphingobium  Bacillus     treatment PAH_status  leaf_amendment_percent  timepoint_day  biological_replicate bacterial_analysis_status       fungal_analysis_status    matched_crosskingdom_status
+sample_id                                                                                                                                                                                                                                                                                    
+1AD1                    0.000        0.035             0.000        0.503            0.005        0.000     0.081       Control     No PAH                       0              1                     3                  included                     included                       included
+1AD7                    0.000        0.029             0.000        0.462            0.000        0.000     0.071       Control     No PAH                       0              7                     3                  included                     included                       included
+1AD14                   0.000        0.015             0.000        0.367            0.000        0.000     0.110       Control     No PAH                       0             14                     3                  included                     included                       included
+1AD28                   0.000        0.029             0.000        0.232            0.000        0.000     0.174       Control     No PAH                       0             28                     3                  included                     included                       included
+1AD56                   0.000        0.018             0.000        0.178            0.000        0.000     0.244       Control     No PAH                       0             56                     3                  included                     included                       included
+2AD1                    0.000        0.073             0.000        0.492            0.000        0.000     0.041      PAH_only        PAH                       0              1                     3                  included                     included                       included
+2AD7                    0.000        0.039             0.000        0.495            0.000        0.000     0.079      PAH_only        PAH                       0              7                     3                  included                     included                       included
+2AD14                   0.000        0.053             0.000        0.402            0.000        0.000     0.121      PAH_only        PAH                       0             14                     3                  included                     included                       included
+2AD28                   0.000        0.053             0.000        0.317            0.000        0.000     0.132      PAH_only        PAH                       0             28                     3                  included                     included                       included
+2AD56                   0.000        0.067             0.000        0.203            0.000        0.000     0.149      PAH_only        PAH                       0             56                     3                  included                     included                       included
+3AD1                    0.131        0.665             0.000        0.084            0.003        0.001     0.032  PAH_10%-Leaf        PAH                      10              1                     3                  included  excluded_insufficient_depth  excluded_no_valid_fungal_pair
+3AD7                    0.204        0.226             0.254        0.048            0.033        0.038     0.009  PAH_10%-Leaf        PAH                      10              7                     3                  included                     included                       included
+3AD14                   0.152        0.193             0.260        0.049            0.036        0.039     0.003  PAH_10%-Leaf        PAH                      10             14                     3                  included                     included                       included
+3AD28                   0.135        0.053             0.446        0.033            0.030        0.016     0.012  PAH_10%-Leaf        PAH                      10             28                     3                  included                     included                       included
+3AD56                   0.088        0.056             0.553        0.028            0.022        0.014     0.015  PAH_10%-Leaf        PAH                      10             56                     3                  included                     included                       included
+4AD1                    0.108        0.771             0.000        0.050            0.000        0.000     0.017  PAH_30%-Leaf        PAH                      30              1                     3                  included                     included                       included
+4AD7                    0.152        0.260             0.000        0.038            0.081        0.030     0.008  PAH_30%-Leaf        PAH                      30              7                     3                  included                     included                       included
+4AD14                   0.068        0.125             0.000        0.012            0.153        0.057     0.003  PAH_30%-Leaf        PAH                      30             14                     3                  included                     included                       included
+4AD28                   0.068        0.111             0.011        0.013            0.122        0.032     0.005  PAH_30%-Leaf        PAH                      30             28                     3                  included                     included                       included
+4AD56                   0.042        0.090             0.011        0.012            0.102        0.022     0.006  PAH_30%-Leaf        PAH                      30             56                     3                  included                     included                       included
+5AD1                    0.000        0.032             0.000        0.530            0.000        0.000     0.147  PAH_70%-Leaf        PAH                      70              1                     3                  included                     included                       included
+5AD7                    0.006        0.558             0.000        0.007            0.003        0.000     0.002  PAH_70%-Leaf        PAH                      70              7                     3                  included                     included                       included
+5AD14                   0.010        0.407             0.000        0.004            0.103        0.029     0.000  PAH_70%-Leaf        PAH                      70             14                     3                  included                     included                       included
+5AD28                   0.000        0.358             0.000        0.001            0.145        0.088     0.000  PAH_70%-Leaf        PAH                      70             28                     3                  included                     included                       included
+5AD56                   0.000        0.224             0.000        0.001            0.148        0.059     0.000  PAH_70%-Leaf        PAH                      70             56                     3                  included                     included                       included
+
+## 8. Relative-abundance sanity checks
+  Bacterial_RelAbund_25 row sums: min=1.000000 max=1.000000
+  Fungal_Counts_All25_Audit 3AD1 total count: 1
+  Fungal_RelAbund_24 row sums: min=1.000000 max=1.000000
+
+## 9. Fungal yeast-like guild trajectories (per sample)
+sample_id                          1AD1   1AD7  1AD14  1AD28  1AD56   2AD1   2AD7  2AD14  2AD28  2AD56   3AD7  3AD14  3AD28  3AD56   4AD1   4AD7  4AD14  4AD28  4AD56   5AD1   5AD7  5AD14  5AD28  5AD56
+kingdom category                                                                                                                                                                                        
+Fungi   Environmental yeast-like  0.110  0.068  0.193  0.116  0.137  0.082  0.098  0.117  0.117  0.098  0.616  0.649  0.318  0.290  0.919  0.877  0.931  0.888  0.972  0.125  0.722  0.753  0.737  0.524
+        Yeast-like saprotroph     0.001  0.000  0.000  0.000  0.000  0.001  0.000  0.000  0.000  0.000  0.017  0.005  0.012  0.005  0.023  0.087  0.045  0.048  0.012  0.129  0.172  0.101  0.124  0.127
+
+## 10. Guild summary means by treatment (fungal yeast-like, bacterial guilds)
+treatment                                          Control  PAH_only  PAH_10%-Leaf  PAH_30%-Leaf  PAH_70%-Leaf
+kingdom  category                                                                                             
+Bacteria Hydrocarbon / xenobiotic-associated taxa    0.509     0.544         0.302         0.304         0.454
+         Nitrogen-associated                         0.104     0.096         0.015         0.005         0.008
+Fungi    Environmental yeast-like                    0.125     0.102         0.468         0.917         0.572
+         Potential pathogen                          0.002     0.003         0.003         0.002         0.004
+         Saprotroph                                  0.015     0.017         0.002         0.001         0.009
+         Yeast-like saprotroph                       0.000     0.000         0.010         0.043         0.131
+
+## 11. Alpha diversity (bacterial Shannon by treatment x day)
+treatment      Control  PAH_only  PAH_10%-Leaf  PAH_30%-Leaf  PAH_70%-Leaf
+timepoint_day                                                             
+1                 1.58      1.54          1.24          0.90          1.47
+7                 1.51      1.57          2.10          2.14          1.08
+14                1.48      1.69          2.15          2.30          1.97
+28                1.62      1.74          1.94          2.32          1.99
+56                1.60      1.77          1.73          2.08          2.09
+
+  Fungal Shannon:
+treatment      Control  PAH_only  PAH_10%-Leaf  PAH_30%-Leaf  PAH_70%-Leaf
+timepoint_day                                                             
+1                 3.45      3.52           NaN          0.99          3.54
+7                 3.51      3.14          2.26          1.15          1.75
+14                2.43      3.07          1.92          0.94          1.66
+28                3.08      3.12          2.44          1.12          1.73
+56                2.83      3.25          2.54          0.78          2.33
+
+## 12. Dispersion (mean distance to centroid) by kingdom x treatment
+treatment  Control  PAH_only  PAH_10%-Leaf  PAH_30%-Leaf  PAH_70%-Leaf
+kingdom                                                               
+Bacteria     0.153     0.129         0.268         0.341         0.403
+Fungi        0.301     0.186         0.290         0.098         0.302
+
+## 13. Top effect-size taxa (rank 1-5 per kingdom)
+ kingdom  rank_within_kingdom                                        taxon_label  Control_median  PAH_only_median  PAH_10pct_leaf_median  PAH_30pct_leaf_median  PAH_70pct_leaf_median
+Bacteria                    1                                        Rhodococcus          0.3669           0.4017                 0.0482                 0.0128                 0.0037
+Bacteria                    2                                             KD4-96          0.3439           0.2188                 0.0128                 0.0074                 0.0011
+Bacteria                    3                                        Pseudomonas          0.0286           0.0534                 0.1931                 0.1249                 0.3577
+Bacteria                    4                                   Pseudomonadaceae          0.0000           0.0000                 0.2597                 0.0000                 0.0000
+Bacteria                    5 Allorhizobium-Neorhizobium-Pararhizobium-Rhizobium          0.0126           0.0112                 0.0961                 0.2218                 0.1325
+   Fungi                    1                          Apiotrichum chiropterorum          0.1036           0.0887                 0.2637                 0.6315                 0.1639
+   Fungi                    2                                        Apiotrichum          0.0085           0.0068                 0.0642                 0.2991                 0.4466
+   Fungi                    3                                     Hyphodontia sp          0.1169           0.1991                 0.0170                 0.0000                 0.0000
+   Fungi                    4                                      Pseudeurotium          0.0885           0.1087                 0.0075                 0.0006                 0.0126
+   Fungi                    5                                           Fungi sp          0.0330           0.0331                 0.0901                 0.0093                 0.0179
+
+## 14. Network summary and hub
+                                        Metric                                                                                     Value
+                          Covariate adjustment OLS residualisation for treatment main effect + time-point main effect (both categorical)
+                              Multiple testing                        Benjamini–Hochberg FDR across 400 bacterial–fungal candidate pairs
+                           Retention threshold                                                            |rho| ≥ 0.60 and BH-FDR < 0.05
+                                Retained edges                                                                                        23
+Connected components among retained-edge nodes                                                                                         3
+  taxon_label  kingdom  degree
+Agaricales sp    Fungi       6
+     Bacillus Bacteria       3
+  Luteibacter Bacteria       3
+
+## 15. Cross-kingdom concordance (Procrustes)
+                                 Metric     Value
+                        Matched samples        24
+             Unconditioned Procrustes r  0.898385
+Treatment/time-conditioned Procrustes r  0.567621
