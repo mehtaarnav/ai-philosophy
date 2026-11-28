@@ -1,0 +1,53 @@
+name: ARENA handoff
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+    inputs:
+      campaign:
+        description: 'Campaign ID; blank verifies all campaigns on selected branch'
+        required: false
+        type: string
+permissions:
+  contents: read
+concurrency:
+  group: arena-handoff-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  fixture:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      PYTHONDONTWRITEBYTECODE: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          fetch-depth: 0
+          ref: ${{ github.event.pull_request.head.sha || github.sha }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: docker pull python:3.12-slim
+      - run: docker pull node:22-bookworm-slim
+      - run: python harness/test_arena.py
+      - name: Select campaign images
+        run: |
+          if python -c 'import json,pathlib,sys; checks=[c for p in pathlib.Path("campaigns").glob("*/responses/*.json") for c in json.loads(p.read_text()).get("answer",{}).get("checks",[])]; sys.exit(0 if any(c.get("file","").endswith(".lean") for c in checks) else 1)'; then docker build -t arena-lean:4.19.0 -f harness/lean.Dockerfile .; fi
+      - name: Replay committed responses and derive next packet
+        env:
+          SELECTED: ${{ inputs.campaign }}
+        run: |
+          mkdir -p "$RUNNER_TEMP/arena-packets"
+          if [ -n "$SELECTED" ]; then
+            python harness/orchestrator.py --mode handoff --campaign "$SELECTED" --out-dir "$RUNNER_TEMP/arena-packets"
+          else
+            python harness/orchestrator.py --mode handoff --all --out-dir "$RUNNER_TEMP/arena-packets"
+          fi
+      - name: Upload next packet and verification state
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: arena-stage-packets
+          path: ${{ runner.temp }}/arena-packets/
+          if-no-files-found: ignore
