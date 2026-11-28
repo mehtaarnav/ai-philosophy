@@ -1,0 +1,124 @@
+
+==============================================================================
+CHECK 1
+  Claim under attack : Day-56 dose-response table (95.9 / 85.1 / 80.7 / 56.0 % removed)
+  Adversarial attack : internal-consistency attack: is legacy_PAH_removed_percent exactly 1 - remains/initial within each treatment, for a single initial?
+------------------------------------------------------------------------------
+  Control         implied initial per row: d1=100.80, d7=73.54, d14=64.18, d28=217.00, d56=100.80
+  Control         max |recomputed(vs 100.8) - reported| = 1.2537 pp
+  PAH_10%-Leaf    implied initial per row: d1=100.80, d7=100.80, d14=100.80, d28=100.80, d56=100.80
+  PAH_10%-Leaf    max |recomputed(vs 100.8) - reported| = 0.0000 pp
+  PAH_30%-Leaf    implied initial per row: d1=100.80, d7=100.80, d14=100.80, d28=100.80, d56=100.80
+  PAH_30%-Leaf    max |recomputed(vs 100.8) - reported| = 0.0000 pp
+  PAH_70%-Leaf    implied initial per row: d1=100.80, d7=100.80, d14=100.80, d28=100.80, d56=100.80
+  PAH_70%-Leaf    max |recomputed(vs 100.8) - reported| = 0.0000 pp
+  PAH_only        implied initial per row: d1=101.45, d7=101.74, d14=101.95, d28=102.37, d56=102.38
+  PAH_only        max |recomputed(vs 100.8) - reported| = 0.8061 pp
+  VERDICT: amended series are EXACTLY consistent with a single initial of 100.8 mg/kg; PAH_only drifts ~0.8 pp (implied initial 101.5-102.4); Control is IRRECONCILABLE (implied initial ranges 64-217 mg/kg) — the Control '99.5% removal' column is not on the same scale as its own remains series (11.7 -> 0.5 mg/kg is only 95.6% removal from the day-1 value)
+
+==============================================================================
+CHECK 2
+  Claim under attack : '10% wins at day 56' (single unreplicated series per treatment)
+  Adversarial attack : Monte-Carlo perturbation of day-56 mg/kg remains with plausible analytical error (CV 5%, 10%, 20%): how often does the 10%-best ordering survive?
+------------------------------------------------------------------------------
+  CV=  5%: P(10% remains best amended) = 1.000; P(best amended beats PAH_only) = 1.0000
+  CV= 10%: P(10% remains best amended) = 1.000; P(best amended beats PAH_only) = 1.0000
+  CV= 20%: P(10% remains best amended) = 1.000; P(best amended beats PAH_only) = 1.0000
+  Gap in mg/kg: 10%=4.14, 30%=15.02, 70%=19.44, PAH_only=45.03
+  VERDICT: the 10%-best ordering at day 56 SURVIVES 20% analytical CV (P=1.000); the amended-vs-PAH_only gap (4.1 vs 45.0 mg/kg) is an order of magnitude larger than the within-dose gaps
+
+==============================================================================
+CHECK 3
+  Claim under attack : 'Pseudomonadaceae appears ONLY in the 10% treatment (absent from Control/PAH_only/30%/70%)'
+  Adversarial attack : raw-count attack: recompute presence/absence and per-sample counts from Bacterial_Counts_25; a treatment median of 0 can hide nonzero taxa
+------------------------------------------------------------------------------
+  Pseudomonadaceae (B005):
+    Control        : nonzero-count samples 0/5; counts []; median relabund 0.0000
+    PAH_only       : nonzero-count samples 0/5; counts []; median relabund 0.0000
+    PAH_10%-Leaf   : nonzero-count samples 4/5; counts [3574, 4345, 5751, 6638]; median relabund 0.2597
+    PAH_30%-Leaf   : nonzero-count samples 2/5; counts [130, 242]; median relabund 0.0000
+    PAH_70%-Leaf   : nonzero-count samples 0/5; counts []; median relabund 0.0000
+  Enterobacteriaceae (B001):
+    Control        : nonzero-count samples 0/5; counts []; median relabund 0.0000
+    PAH_only       : nonzero-count samples 0/5; counts []; median relabund 0.0000
+    PAH_10%-Leaf   : nonzero-count samples 5/5; counts [915, 2008, 2096, 2515, 3479]; median relabund 0.1350
+    PAH_30%-Leaf   : nonzero-count samples 5/5; counts [511, 1541, 1714, 2493, 2736]; median relabund 0.0683
+    PAH_70%-Leaf   : nonzero-count samples 2/5; counts [169, 310]; median relabund 0.0000
+  VERDICT: 'only in 10%' is FALSE at count level — Pseudomonadaceae is present (real counts, not depth artifacts) in 30% samples; median-zero 'absence' is an aggregation artifact. The 10%-dominance contrast (median 0.26 vs ~0.01 traces) survives
+
+==============================================================================
+CHECK 4
+  Claim under attack : 'Elevated Pseudomonas at 10% (0.193 median vs 0.053 PAH_only) supports a 10%-specific Gammaproteobacterial bloom'
+  Adversarial attack : omitted-comparator attack: the draft never states the 70% Pseudomonas median; recompute all treatment medians and the effect of excluding the day-1 samples (3AD1 etc.) on each contrast
+------------------------------------------------------------------------------
+  Pseudomonas medians:              Control=0.0286, PAH_only=0.0534, PAH_10%-Leaf=0.1931, PAH_30%-Leaf=0.1249, PAH_70%-Leaf=0.3577
+  Pseudomonas medians excl. day 1: Control=0.0231, PAH_only=0.0534, PAH_10%-Leaf=0.1247, PAH_30%-Leaf=0.1181, PAH_70%-Leaf=0.3824
+  Pseudomonadaceae medians:              Control=0.0000, PAH_only=0.0000, PAH_10%-Leaf=0.2597, PAH_30%-Leaf=0.0000, PAH_70%-Leaf=0.0000
+  Pseudomonadaceae medians excl. day 1: Control=0.0000, PAH_only=0.0000, PAH_10%-Leaf=0.3529, PAH_30%-Leaf=0.0053, PAH_70%-Leaf=0.0000
+  VERDICT: Pseudomonas is HIGHEST at 70% (0.358), double its 10% value (0.193) — the draft's 'elevated at 10%' framing is selective; the Gammaproteobacteria signal is dose-general, not 10%-specific
+
+==============================================================================
+CHECK 5
+  Claim under attack : Bacterial diversity claim ('Shannon rises to 2.10-2.15 at 10%') and caveat 2's depth numbers ('3AD1 filtered_feature_count_sum 19,266 vs ~2,000-4,800 elsewhere')
+  Adversarial attack : confound-and-quote attack: correlate library size with Shannon, test the day-56 endpoint Shannon, and audit the draft's quoted depth figures against both Alpha_Diversity and Sequence_QC
+------------------------------------------------------------------------------
+  Spearman(Shannon, filtered_reads), bacteria, n=25: rho=-0.091
+  Alpha_Diversity filtered_feature_count_sum: min=1483 median=12231 max=29907; 3AD1=19266 3AD7=17094
+  Sequence_QC bacterial filtered_reads: min=25482 median=38569 max=56047; 3AD1=38569
+  10% Shannon by day: [1.24, 2.1, 2.15, 1.94, 1.73]
+  PAH_only by day:    [1.54, 1.57, 1.69, 1.74, 1.77]
+  VERDICT: (i) the draft's 19,266 figure for 3AD1 is REAL (Alpha_Diversity filtered_feature_count_sum) but the comparison '~2,000-4,800 elsewhere' is FALSE: the actual range is 1,483-29,907 (median 12,231) and the DEEPEST libraries are 5AD14/5AD7 in the 70% arm — the draft's depth-confound direction is inverted; Sequence_QC reads are near-uniform (26,470-60,593, 3AD1=38,569); (ii) the Shannon 'rise to 2.10-2.15' is a days-7/14 peak only: at the day-56 endpoint 10% Shannon (1.73) is BELOW PAH_only (1.77); (iii) Shannon-depth correlation is negligible (rho=-0.09), but all diversity is computed on only 20 PRE-FILTERED candidate features, so 'niche diversity' language overreaches the retained table
+
+==============================================================================
+CHECK 6
+  Claim under attack : Session 1 quoted treatment medians are 'from Taxon_Effect_Sizes'
+  Adversarial attack : reproduction attack: recompute every median from Bacterial_RelAbund_25 and compare to the published effect-size sheet
+------------------------------------------------------------------------------
+  max |recomputed median - Taxon_Effect_Sizes median| over all bacterial features x treatments: 0.000000
+  VERDICT: 'below 1e-6 => sheet faithfully summarises raw relabund'
+
+==============================================================================
+CHECK 7
+  Claim under attack : '30% reversal (day 7→14: 52.9→49.8) is a real degradation decay' vs 'measurement noise'
+  Adversarial attack : magnitude attack: express the reversal in mg/kg and as a fraction of typical PAH GC-MS uncertainty; likewise the 70% day 28→56 reversal
+------------------------------------------------------------------------------
+  PAH_30%-Leaf: day7 remains=47.50 -> day14 remains=50.58 (+3.07 mg/kg, +6.5 % relative)
+  PAH_70%-Leaf: day28 remains=17.20 -> day56 remains=19.44 (+2.24 mg/kg, +13.0 % relative)
+  A +/-10% analytical CV on each value makes a ~3-7% relative increase indistinguishable from zero: the reversals are NOT statistically resolvable with n=1
+
+==============================================================================
+CHECK 8
+  Claim under attack : Fungal 'yeast-like takeover' means (0.468 / 0.917 / 0.572)
+  Adversarial attack : recomputation attack: rebuild per-sample yeast-like abundance from raw fungal counts and check sensitivity to the 3AD1 exclusion
+------------------------------------------------------------------------------
+treatment      Control  PAH_only  PAH_10%-Leaf  PAH_30%-Leaf  PAH_70%-Leaf
+timepoint_day                                                             
+1                0.111     0.083         1.000         0.941         0.254
+7                0.068     0.098         0.633         0.964         0.894
+14               0.193     0.117         0.655         0.976         0.854
+28               0.116     0.117         0.330         0.936         0.861
+56               0.137     0.098         0.295         0.984         0.650
+  treatment means (all 5 days incl. day-1-by-treatment): Control=0.125, PAH_only=0.103, PAH_10%-Leaf=0.582, PAH_30%-Leaf=0.960, PAH_70%-Leaf=0.703
+  treatment means (24-sample set): Control=0.125, PAH_only=0.103, PAH_10%-Leaf=0.478, PAH_30%-Leaf=0.960, PAH_70%-Leaf=0.703
+
+==============================================================================
+CHECK 9
+  Claim under attack : Hidden degrees of freedom: is any conclusion robust to the choice of endpoint day?
+  Adversarial attack : endpoint-sensitivity attack: rank amendments at every timepoint, not just day 56; a recommendation that flips across days is fragile
+------------------------------------------------------------------------------
+  day  7: best amended = PAH_70%-Leaf    (60.2%); 10% at 55.7% [-4.5 pp below best]
+  day 14: best amended = PAH_10%-Leaf    (75.4%); 10% at 75.4% [BEST]
+  day 28: best amended = PAH_10%-Leaf    (88.2%); 10% at 88.2% [BEST]
+  day 56: best amended = PAH_10%-Leaf    (95.9%); 10% at 95.9% [BEST]
+  cumulative % removed over days 7-56: PAH_10%-Leaf=315, PAH_30%-Leaf=252, PAH_70%-Leaf=293  (argmax = PAH_10%-Leaf)
+
+==============================================================================
+CHECK 10
+  Claim under attack : Design integrity: 'n = 1 per cell' and the unexplained AL-Rem row
+  Adversarial attack : audit attack: re-verify replication, sequencing depth spread, and whether the excluded 26th row betrays a hidden 100%-leaf arm
+------------------------------------------------------------------------------
+  biological_replicate values: [np.int64(3)]
+  bacterial filtered_reads range: 25482 - 56047 (median 38569)
+sample_id            treatment  timepoint_day  replicate bacteria_status fungi_status matched_status
+   AL-Rem legacy PAH_100%-Leaf             28          3        excluded     excluded       excluded
+  fungal filtered_reads for 3AD1: 3 (median across samples 10959)
