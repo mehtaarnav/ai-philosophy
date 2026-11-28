@@ -41,3 +41,9 @@ A second published instrument shows the same aliasing structure in evaluation ra
 | Dose-response: fewer fans = less HA | Netherlands: full recovery at 1/3 capacity; England: no recovery at ~5% capacity; some small-crowd windows worse than empty (confounded) | Crowd size alone does not order the effects across countries; do not build quantitative dose-response claims on this data. |
 
 Reopening criteria: referee-identity data to separate refereeing from player behavior; independent dataset with attendance counts; a pre-registered discriminating prediction on a future crowd disruption.
+
+### HEA decision and source-data follow-up (C21–C22)
+
+The assumption that the same stress bounds determine the same life ranking or optimal measurement is false even with complete fixed Paris rate curves (C21). It fails because exposure along the crack-length path matters. Conversely, supplying that path and the decision makes the one-point design accessible to established methods; do not relabel that achievement as autonomous inquiry.
+
+The missing rate scale in the published CSV does not imply missing measurements in the scientific record. C22 retrieves paired rate curves from the original workbook and performs overlap-limited comparisons. New qualified testing may still be required because the existing measurements do not match the target conditions, not because the rates were absent from the derivative CSV.

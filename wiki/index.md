@@ -4,7 +4,7 @@ Start here at every new research session. This is the maintained synthesis, not 
 
 ## Research navigation
 - [Current state](current-state.md) — active question, blockers, stopping/reopening criteria.
-- [Claim register](claims.md) — C01–C20 with evidence scope.
+- [Claim register](claims.md) — C01–C22 with evidence scope.
 - [Phase XXIII](../research/phase-xxiii.md) — reconciliation of Phases XX–XXII, exact identification limits (C20), R1–R4 decomposition of C13, positive account with falsifiable consequences K1–K4.
 - [Contradictions and dead ends](contradictions.md) — failures and superseded interpretations.
 - [Verification and specification](verification-and-specification.md) — proof correctness versus adequacy of what is checked.
@@ -20,6 +20,7 @@ Start here at every new research session. This is the maintained synthesis, not 
 - [Log](log.md) — append-only history of knowledge updates.
 
 ## Evidence and maintenance
+- [Semantic integration crosswalk](../audit/2026-11-28-semantic-consolidation.md) — claim/source identifiers, retained parent history and verification scope.
 - [Raw sources](../raw/README.md), [historical phase inventory](../research/INDEX.md), [verification ledger](../audit/STATUS.md).
 - [Agent protocol](../AGENTS.md) — read before modifying the wiki; run `python wiki/lint.py` for structural checks.
 - [Repository README](../README.md).

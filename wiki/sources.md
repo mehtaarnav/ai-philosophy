@@ -51,7 +51,7 @@ The references above reflect prior investigations and this ingest. Apart from di
 - S20 [Benavoli, Facchini, Zaffalon, quantum mechanics from bounded coherence](https://arxiv.org/abs/1903.04406) and [computation-theoretic aspects](https://arxiv.org/abs/1902.03513); occupies "coherence is a computational resource".
 - S21 "All rationality is bounded" (Synthese 2026); occupied with the 2026 LLM Dutch-book/incoherence-certificate cluster: [arXiv 2610.21567](https://arxiv.org/abs/2610.21567), [arXiv 2609.33209](https://arxiv.org/abs/2609.33209), [arXiv 2605.30335](https://arxiv.org/abs/2605.30335).
 - S22 [De Bona & Finger, Measuring inconsistency in probabilistic logic: rationality postulates and Dutch book interpretation](https://www.sciencedirect.com/science/article/pii/S0004370215000922) (Artificial Intelligence, 2015); distance-based and Dutch-book incoherence measures coincide, LP-computable. Abstract-level inspection; the frequently cited companion "Linear programs for measuring inconsistency in probabilistic logics" (KR 2014) not separately verified.
-Sources S16-S22 are reserved for the detection-value phase (separate branch).
+Sources S16–S22 refer to the detection-value phase; independent HEA sources formerly using S16–S20 are now S37–S41. See the integration crosswalk.
 
 ## Phase XXII (Taste-Bench hindsight evaluation)
 
@@ -59,3 +59,13 @@ Sources S16-S22 are reserved for the detection-value phase (separate branch).
 - S34 [wbopan/tastebench](https://github.com/wbopan/tastebench), released evaluation harness cloned and inspected (protocol v1, scoring, per-model summary.json for all 14 models including joint two-order outcomes and position-choice counts; no per-item or per-horizon data released).
 - S35 [wenbopan/taste-bench dataset card](https://huggingface.co/datasets/wenbopan/taste-bench), public README inspected; dataset gated (HTTP 401 without token), item-level data NOT accessed. All quantitative analysis rests on published tables, which were recomputed. Gating re-confirmed 2026-11-28 via Hub API and datasets-server rows API; the external label-stability issue (wbopan/tastebench#1, opened 2026-10-17) remains open with no comments.
 - S36 [metr-evals/malt-public](https://huggingface.co/datasets/metr-evals/malt-public), METR MALT transcript release cited by S33 as the research-trajectory source; not accessed this session.
+
+## HEA evidence recovery (integrated from independent branch)
+
+- S37 [ASTM E647-24](https://www.astm.org/e0647-24.html), public scope/significance sections inspected; growth-rate data, loading conditions and implications for component-life applications.
+- S38 [Damelin, Ragozin and Werman](https://arxiv.org/abs/1812.02302), best uniform affine approximation of a convex function on a simplex. Public theorem summary inspected; C21 gives a self-contained one-dimensional proof.
+- S39 [Jan Kohout](https://www.gruppofrattura.it/ocs/index.php/esis/ECF17/paper/download/6513/3132), reparameterization of Paris law at reference stress, checked against text; correlation-reduction objective differs from fixed-path worst-case life width.
+- S40 [Probabilistic fatigue life prediction for welded joints](https://pmc.ncbi.nlm.nih.gov/articles/PMC7412069/), checked log-linear regression and propagation of slope/scale uncertainty through a Paris life integral.
+- R08 [Paris decision certificate](../raw/2026-11-28-paris-decision-certificate.md), [synthetic numerical replay](../experiments/paris_decision_certificate.mjs) and [recorded outputs](../data/paris-decision-certificate.json).
+- S41 [Chen et al., HEA fatigue workbook](https://archive.materialscloud.org/records/8qm08-ty469), both FCGR sheets parsed from checksum-verified workbook; [dataset paper](https://www.nature.com/articles/s41597-022-01368-5).
+- R09 [HEA curve recovery and observed witnesses](../raw/2026-11-28-hea-curve-recovery.md) and [replay from workbook](../experiments/hea_curve_recovery.py).
