@@ -17,3 +17,7 @@ Related: [claim register](claims.md), [current state](current-state.md), [normat
 
 ### Additional negative evidence
 A schema expansion can add arbitrary tagged copies and thus arbitrary unary Kan residual without acquiring new external evidence (C14). The paper's theorem remains correct. Its actual HEA example reproduces a descriptive gate, but the phase coefficient is not identifiable with unrestricted source effects (C15). A larger schema alone is not a certificate of scientific knowledge. Reopen only for a discriminating, decision-relevant claim with identified assumptions, or a resource-bounded representational benefit.
+
+The assumption that the same stress bounds determine the same life ranking or optimal measurement is false even with complete fixed Paris rate curves (C16). It fails because exposure along the crack-length path matters. Conversely, supplying that path and the decision makes the one-point design accessible to established methods; do not relabel that achievement as autonomous inquiry.
+
+The missing rate scale in the published CSV does not imply missing measurements in the scientific record. C17 retrieves paired rate curves from the original workbook and performs overlap-limited comparisons. New qualified testing may still be required because the existing measurements do not match the target conditions, not because the rates were absent from the derivative CSV.

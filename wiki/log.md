@@ -14,3 +14,9 @@ Both original ZIPs were transferred as binary Git blobs, with exact SHA-1 object
 
 ## [2026-11-28] research | Audit actual schema-changing scientific discovery
 Read Wang/Buehler v2 and released HEA CSV. Independently executed provenance and matched-condition checks, reproduced pooled statistics, proved exact source-phase aliasing and constructed a redundant-copy Kan diagnostic counterexample (C14–C15). Checked original dual-phase study abstract: known stress-ratio dependence. Added pinned replay code and result JSON. No new agent runs or Lean proofs. No foundational breakthrough claimed.
+
+## [2026-11-28] research | Test a decision-specific fatigue measurement certificate
+Audited the original report's inquiry-formation premise, archived phase inventory and exact scope of Lean checks, and reproduced the HEA gate. The previous HEA script matched numerical output but omitted two provenance fields; replay now reproduces the archived bytes. For a specified Paris-regime path, derived a rate-ratio certificate and a minimax one-point calibration formula (C16). Verified a path-dependent reversal and compared with independent numerical grids in 60 synthetic path/interval combinations. Checked the connection to established fatigue and approximation work. Does not close C13; no new agent runs, wet-lab tests or Lean proofs.
+
+## [2026-11-28] research | Follow the HEA summary to the underlying rates
+Downloaded and checksum-verified the original Materials Cloud workbook, recovered 28 curves, reproduced the complete-case medians and computed overlap-restricted rate envelopes with all duplicate stresses represented. Three of four partially matched reported pairs show crossovers (C17). Added source cells, witnesses and pinned replay code. This changes the status of rate evidence from omitted in the decision summary to available with limits in the source archive; it does not establish component performance.

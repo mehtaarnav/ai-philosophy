@@ -3,7 +3,8 @@
 // Otherwise fetch the pinned public source; verify Git blob SHA before analysis.
 import {readFileSync} from 'node:fs';
 import {createHash} from 'node:crypto';
-const csv=process.argv[2]?readFileSync(process.argv[2],'utf8'):await fetch('https://raw.githubusercontent.com/lamm-mit/scienceclaw/38b2f681e87272cd505c9b2671760fc3729756c2/categoryscienceclaw/HEA/hea_fcgr_summary_clean.csv').then(r=>{if(!r.ok)throw Error(String(r.status));return r.text()});
+const upstreamCommit='38b2f681e87272cd505c9b2671760fc3729756c2';
+const csv=process.argv[2]?readFileSync(process.argv[2],'utf8'):await fetch(`https://raw.githubusercontent.com/lamm-mit/scienceclaw/${upstreamCommit}/categoryscienceclaw/HEA/hea_fcgr_summary_clean.csv`).then(r=>{if(!r.ok)throw Error(String(r.status));return r.text()});
 const sha=createHash('sha1').update('blob '+Buffer.byteLength(csv)+'\0').update(csv).digest('hex');
 if(sha!=='010dc7d497b92478838a7918bd6ce6e594761a50')throw Error('Input SHA mismatch: '+sha);
 function audit(csv){
@@ -38,4 +39,4 @@ function audit(csv){
  const residualInflation=[1,2,5,20].map(k=>({copies:k,oldCardinality:15,newResidual:k*15,independentInformationBits:0}));
  return {rows:rows.length,complete:complete.length,base,allSlope:stats(rows.filter(r=>r.m!==null)),matched,sourcePhase,leaveOne,alias:{dualSource,exact:alias,maxDifferenceOppositePhaseEffects:Math.max(...opposite)},representationInvariant,rateReversal,residualInflation};
 }
-console.log(JSON.stringify(audit(csv),null,2));
+console.log(JSON.stringify({upstreamCommit,sourceBlob:sha,...audit(csv)},null,2));
