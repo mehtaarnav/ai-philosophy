@@ -20,3 +20,11 @@ Session 2 (independent critique): `session-2-critique.md`, produced by
 ```bash
 python3 pilot/runs/grassland-seedlings/arm-a/scripts/03_adversarial.py
 ```
+
+Session 3 (reconciliation and final report): `final-report.md`, produced by
+`scripts/04_session3_reconciliation.py` (deterministic, fixed seed; captured
+stdout in `outputs/session3_reconciliation.txt`; also writes
+`outputs/session3_per_species_logOR_corrected.csv`).
+```bash
+python3 pilot/runs/grassland-seedlings/arm-a/scripts/04_session3_reconciliation.py
+```
