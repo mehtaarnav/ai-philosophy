@@ -1,0 +1,13 @@
+# Verification coupling audit — recovered research notes
+
+Date: 2026-11-28. Provenance: reconstruction of the assistant's research report in the current conversation, not a verbatim transcript. The original computational package was delivered separately as verification_coupling_audit.zip (SHA-256 40f290bc364c585ff155f68d834081288e26aa0f83aa4e81603ce4281111d73f; three Python files). The package was not yet copied into Git when this note was written.
+
+For a finite simplex p and real coefficients a,c,B, maximize |a^T p|-||Bp||_1-c^T p. Two LPs suffice (target sign +/-); at a maximizer, fix Bp, and maximize the remaining linear objective over nonnegative p with normalization. A basic solution uses at most m+1 labels (m rows of B). Sharp example B=[I_m,-1], a_i=1/(2m), c=0: uniform support gives Bp=0; a proper subset has L1 norm >=1/m.
+
+For a two-run outcome matrix H, persistent configuration F_P=sum_i p_i H_ii; resampled F_R=p^T H p. Difference=sum_(i<j) p_i p_j (H_ij+H_ji-H_ii-H_jj). All mixtures invariant iff every parenthesized coefficient is zero. With D=max absolute coefficient, the maximum absolute difference lies between D/4 and D(1-1/n)/2, both sharp. Worst-case independent resampling optimization can encode clique via Motzkin–Straus; persistent mixture optimization is affine when the permissible mixture is fixed across both calls. This is a statement about parameterization and permitted interventions, NOT an intrinsic identity theorem: a single latent random seed can encode both draws.
+
+Reported computations: 1,800 LP checks; 900 magnitude-only matrix sign reconstructions; 1,099 graphs up to five vertices; 38,000 numerical coupling checks; 3,024 compressed mixtures. Quadratic sparsification claim (moment-preserving compression, O((m+2)W/delta) support) remains pending full proof/priority review. These counts are historical results, not fresh verification by this ingest.
+
+Corral resistor v4 empirical resampling: 700 trials in the public CSV (blob b3238e378f05441f7d93fc00a016b9a32411fd73, seven configurations, 20 tasks, five trials per configuration-task). With replacement conditional on task, average persistent vs independently resampled two-success probability: level 1 = 0.6057142857 vs 0.4819591837, level 2 = 0.2354285714 vs 0.1469387755. Difference equals between-configuration variance of empirical success fractions within tasks. This is not a new model experiment or a measurement of memory. Original dataset: https://github.com/lamalab-org/corral/blob/main/reports/resistor_network/full/trials.csv
+
+No defect established in AlphaProof Code; no novel cryptographic theorem claimed. No new Lean verification reported for these claims.

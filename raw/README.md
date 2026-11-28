@@ -1,0 +1,10 @@
+# Raw source layer
+
+Do not revise the contents of source snapshots after ingestion; corrections belong in the wiki or a new dated snapshot. The existing [conversation archive](../research-archive/AI_Philosophy_Research_Chat_Archive.txt), [Deep Research report](../research-archive/original-deep-research-report.md), historical [phase notes](../research/INDEX.md), [data](../data), [experiments](../experiments), and [Lean source](../lean/EpistemicArchive.lean) remain in their original locations and serve as raw evidence for the wiki. No need to duplicate them. These include reconstructions, not all exact original artifacts.
+
+New material:
+- [Verification coupling notes](2026-11-28-verification-coupling-notes.md): dated reconstruction from the conversation.
+- [Counterfactual coherence report](2026-11-28-counterfactual-coherence.md): recoverable research README from the latest computational package, copied as text.
+- Original package hashes and source locations are in the [source register](../wiki/sources.md).
+
+External papers are linked rather than copied; their content is not assumed to be locally archived. Never silently conflate a citation with access to its complete text.

@@ -2,6 +2,15 @@
 
 This repository preserves a long independent-research exploration of epistemic autonomy, artificial agency, fallible measurement, capability acquisition, and AI-generated mathematics. It is a working research record, **not a paper claiming a foundational breakthrough**.
 
+## Start here: maintained research wiki
+
+- [Wiki index](wiki/index.md) — interlinked concepts and sources.
+- [Current research state](wiki/current-state.md) — single active question and unresolved obstacle.
+- [Claims](wiki/claims.md) and [contradictions](wiki/contradictions.md) — exact evidence, novelty status, failed approaches.
+- [Chronological log](wiki/log.md) and [agent instructions](AGENTS.md) — ingest, query and lint workflows.
+
+Based on Karpathy's LLM Wiki pattern. Original evidence stays separate from evolving synthesis. Run `python wiki/lint.py` to check the structure.
+
 ## Original material
 
 - [Recovered conversation archive](research-archive/AI_Philosophy_Research_Chat_Archive.txt) — early phases are summaries; later messages adapted to text.
