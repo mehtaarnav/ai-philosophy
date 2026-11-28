@@ -29,6 +29,15 @@ The references above reflect prior investigations and this ingest. Apart from di
 - S14 [Seifi et al. (2015)](https://doi.org/10.1007/s11837-015-1563-9), publisher abstract directly read; already notes stress-ratio-sensitive slopes. Full paywalled text not inspected.
 - S15 [Barrett & Halvorson, Morita Equivalence](https://arxiv.org/abs/1506.04675), prior art for adding sorts without increasing theoretical content; bibliographic/abstract check, not complete reading.
 
+## Added 2026-11-28 (prior-art sweeps and Phase XX)
+
+- S16 [Epistemic Sybil Resistance: Multiplying AI Agents Without Multiplying Evidence](https://arxiv.org/abs/2609.01873); provenance DAGs, data-processing inequality, Blackwell, dependence-aware aggregation. Occupies the provenance-adjusted-evidence program. Abstract-level inspection; full text not read.
+- S17 [Provenance-Aware Belief Updating in Human-AI Feedback Loops](https://arxiv.org/abs/2610.13008); LQET framework. Abstract-level inspection.
+- S18 [Adaptive experimentation under misspecification detection](https://arxiv.org/abs/2611.07529); detect-vs-diagnose in sequential design. Abstract-level inspection; closest neighbor to C16.
+- S19 [Cerreia-Vioglio, Hansen, Maccheroni, Marinacci, decision theory under misspecification](https://restud.com), Review of Economic Studies 2026; plus Guarda & Montiel Olea, endogenous misspecification. Abstract-level inspection; robust-Bayes prior art for T2.
+- S20 [Benavoli, Facchini, Zaffalon, quantum mechanics from bounded coherence](https://arxiv.org/abs/1903.04406) and [computation-theoretic aspects](https://arxiv.org/abs/1902.03513); occupies "coherence is a computational resource".
+- S21 "All rationality is bounded" (Synthese 2026); occupied with the 2026 LLM Dutch-book/incoherence-certificate cluster: [arXiv 2610.21567](https://arxiv.org/abs/2610.21567), [arXiv 2609.33209](https://arxiv.org/abs/2609.33209), [arXiv 2605.30335](https://arxiv.org/abs/2605.30335).
+- S22 [De Bona & Finger, Measuring inconsistency in probabilistic logic: rationality postulates and Dutch book interpretation](https://www.sciencedirect.com/science/article/pii/S0004370215000922) (Artificial Intelligence, 2015); distance-based and Dutch-book incoherence measures coincide, LP-computable. Abstract-level inspection; the frequently cited companion "Linear programs for measuring inconsistency in probabilistic logics" (KR 2014) not separately verified.
 Sources S16-S22 are reserved for the detection-value phase (separate branch).
 
 ## Phase XXII (Taste-Bench hindsight evaluation)
