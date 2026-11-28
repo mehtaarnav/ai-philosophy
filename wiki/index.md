@@ -4,6 +4,7 @@ Start here at every new research session. This is the maintained synthesis, not 
 
 ## Research navigation
 - [Current state](current-state.md) — active question, blockers, stopping/reopening criteria.
+- [Claim register](claims.md) — C01–C15, C18 with evidence scope; two claim numbers are reserved by the open detection-value PR.
 - [Claim register](claims.md) — C01–C17 with evidence scope.
 - [Contradictions and dead ends](contradictions.md) — failures and superseded interpretations.
 - [Verification and specification](verification-and-specification.md) — proof correctness versus adequacy of what is checked.

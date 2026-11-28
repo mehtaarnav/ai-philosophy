@@ -29,6 +29,19 @@ The references above reflect prior investigations and this ingest. Apart from di
 - S14 [Seifi et al. (2015)](https://doi.org/10.1007/s11837-015-1563-9), publisher abstract directly read; already notes stress-ratio-sensitive slopes. Full paywalled text not inspected.
 - S15 [Barrett & Halvorson, Morita Equivalence](https://arxiv.org/abs/1506.04675), prior art for adding sorts without increasing theoretical content; bibliographic/abstract check, not complete reading.
 
+## Empty-stadium home-advantage literature (Phase XXI)
+
+- S23 [Leitner, Daumann, Follert & Richlan (2023), Management Review Quarterly 73:605-633](https://link.springer.com/article/10.1007/s11301-021-00254-5), systematic review concluding most studies find significant HA decline; abstract and excerpts inspected, not full text.
+- S24 [Benz & Lopez (2023), AStA Advances in Statistical Analysis 107:205-232](https://link.springer.com/article/10.1007/s10182-021-00413-9), bivariate Poisson, 17 leagues, "very mixed" results; abstract/summary inspected.
+- S25 [Leitner & Richlan (2021), Frontiers in Sports and Active Living](https://www.frontiersin.org/journals/sports-and-active-living/articles/10.3389/fspor.2021.720488/full), referees in ghost games; HA "vanished" in 2019/20 ghost games vs 2018/19 cross-season comparison; directly read (HTML).
+- S26 [Fischer & Haucap (2021), Journal of Sports Economics 22(8):982-1008](https://journals.sagepub.com/doi/10.1177/15270025211026552), German ghost games; significant decline only for Bundesliga 1. Abstract inspected; full text not read.
+- S27 Bryson, Dolton, Reade, Schreyer & Singleton (2021), "Causal effects of an absent crowd on performances and refereeing decisions during COVID-19", Economics Letters 109664. No robust outcome effect; citation verified via reference lists (S23, S26), original not directly read.
+- S28 Hill & Van Yperen (2021), "Losing the home field advantage when playing behind closed doors during COVID-19: change or chance?"; Spain/Italy/England maintain HA without fans, Germany flips; citation verified via S23, details from secondary sources only.
+- S29 Scoppa (2021), "Social Pressure in the Stadiums: Do Agents Change Behavior without Crowd Support?", Journal of Behavioral and Experimental Economics; ~0.1 points per game effect; citation verified via S23/S26 reference lists, original not directly read.
+- S29b [Fischer & Haucap (2022), Kyklos 75(1)](https://onlinelibrary.wiley.com/doi/full/10.1111/kykl.12291), German HA recovery in 2020/21 interpreted as psychological habituation; directly relevant prior art for the episode-specificity finding; abstract and excerpts inspected.
+- S30 [arXiv 2411.12509](https://arxiv.org/abs/2411.12509) and its [independent review at pith.science](https://pith.science/paper/2411.12509); Bundesliga HA recovery 2020/21; review notes the 2019/20 effect loses significance under match fixed effects. Directly read (HTML/abstract).
+- S31 ["No Home Bias in Ghost Games" (2021)](https://www.researchgate.net/publication/357850675_No_Home_Bias_in_Ghost_Games), EPL 83 ghost games vs same 83 fixtures with fans, home advantage disappears; conflicting with the present E0 within-season null; abstract inspected, authorship not confirmed.
+- S32 [xgabora/Club-Football-Match-Data](https://github.com/xgabora/Club-Football-Match-Data), raw match dataset used for all Phase XXI computations; integrity checks in the phase document.
 ## Added 2026-11-28 (prior-art sweeps and Phase XX)
 
 - S16 [Epistemic Sybil Resistance: Multiplying AI Agents Without Multiplying Evidence](https://arxiv.org/abs/2609.01873); provenance DAGs, data-processing inequality, Blackwell, dependence-aware aggregation. Occupies the provenance-adjusted-evidence program. Abstract-level inspection; full text not read.
