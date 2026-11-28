@@ -1,0 +1,848 @@
+{
+  "checks": [
+    {
+      "id": "II-two-bit-equilibrium",
+      "cases": 6561,
+      "result": "PASS",
+      "detail": "All ternary utility tables, integer additive tilts -4..4; tests two-bit claim only."
+    },
+    {
+      "id": "IV-parity-risk",
+      "cases": 161,
+      "result": "PASS",
+      "detail": "All distributions with denominator 8 on F2^2; average includes zero mask; ratios 0.4, 0.5"
+    },
+    {
+      "id": "VII-public-fingerprints",
+      "cases": 44,
+      "result": "PASS",
+      "detail": "Projection archive; explicit collision attack. Does not prove arbitrary adaptive secrecy theorem."
+    },
+    {
+      "id": "X-detection",
+      "cases": 704,
+      "result": "PASS",
+      "detail": "64 matrices, 512 null and 192 alternative outcomes; false positive 1/2, false negative 0, identical (archive,Z) laws for three nonzero hypotheses."
+    },
+    {
+      "id": "XII-interval-quotient",
+      "cases": 20,
+      "result": "PASS",
+      "detail": "Equally spaced midpoints on [0,1], quotient distance between endpoints; general metric theorem not checked."
+    },
+    {
+      "id": "XIV-polynomial-hit-count",
+      "cases": 3078,
+      "result": "PASS",
+      "detail": "Combinatorial miss probability for d exceptional points; assumes polynomial zero-set bound and feasible perturbation."
+    },
+    {
+      "id": "XV-reference-distance",
+      "cases": 59925,
+      "result": "PASS",
+      "detail": "Exhaustive nonzero sensitivity rows, s<=3, m<=5, t<=2; exact disjoint Hamming balls."
+    },
+    {
+      "id": "XV-nonadaptive-design",
+      "cases": 9,
+      "result": "PASS",
+      "detail": "Exact multiplicity enumeration s=2,3 t=0..3; s=4,t=0; remaining s=4 values not reproduced."
+    },
+    {
+      "id": "XVI-affine-minimax",
+      "cases": 15336,
+      "result": "PASS",
+      "detail": "Exact finite world counts and uniform-prior Bayes risk, 18 configurations; rank recurrence checked."
+    },
+    {
+      "id": "XVII-balanced-pathways",
+      "cases": 136,
+      "result": "PASS",
+      "detail": "All positive compositions n<=16; maximizer balanced. Not a check of mixing theorem."
+    },
+    {
+      "id": "XVIII-first-signal",
+      "cases": 36,
+      "result": "PASS",
+      "detail": "Exhaustive query coverage cardinalities; confirms first-signal bound's counting argument, not full adaptive identification."
+    },
+    {
+      "id": "XIX-weighted-minimax",
+      "cases": 126,
+      "result": "PASS",
+      "detail": "Independent memoized minimax over all informative prefix queries; 5318325 nonterminal decision states."
+    },
+    {
+      "id": "normative-switch",
+      "cases": 1,
+      "result": "PASS",
+      "detail": "Both proper-score value functions improve in expectation; pointwise minimum decreases."
+    },
+    {
+      "id": "posterior-garbling",
+      "cases": 10,
+      "result": "PASS",
+      "detail": "C is contracted A/B posterior mixture, dominated by mixture but not individually by A or B."
+    },
+    {
+      "id": "pressure-absorption",
+      "cases": 4,
+      "result": "PASS",
+      "detail": "Checks algebraic exponents only, conditional on stated localized PDE inequalities."
+    },
+    {
+      "id": "fourier-truncation",
+      "cases": 16785408,
+      "result": "PASS",
+      "detail": "Numerical stable algebraic conjugate evaluation; max absolute error vs archived rounded values 4.5548832439124e-7. Does not prove endpoint divergence."
+    }
+  ],
+  "data": {
+    "fingerprint_collision": [
+      [
+        1,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        0
+      ],
+      [
+        2,
+        0,
+        1
+      ],
+      [
+        2,
+        1,
+        1
+      ],
+      [
+        2,
+        2,
+        0
+      ],
+      [
+        3,
+        0,
+        1
+      ],
+      [
+        3,
+        1,
+        1
+      ],
+      [
+        3,
+        2,
+        1
+      ],
+      [
+        3,
+        3,
+        0
+      ],
+      [
+        4,
+        0,
+        1
+      ],
+      [
+        4,
+        1,
+        1
+      ],
+      [
+        4,
+        2,
+        1
+      ],
+      [
+        4,
+        3,
+        1
+      ],
+      [
+        4,
+        4,
+        0
+      ],
+      [
+        5,
+        0,
+        1
+      ],
+      [
+        5,
+        1,
+        1
+      ],
+      [
+        5,
+        2,
+        1
+      ],
+      [
+        5,
+        3,
+        1
+      ],
+      [
+        5,
+        4,
+        1
+      ],
+      [
+        5,
+        5,
+        0
+      ],
+      [
+        6,
+        0,
+        1
+      ],
+      [
+        6,
+        1,
+        1
+      ],
+      [
+        6,
+        2,
+        1
+      ],
+      [
+        6,
+        3,
+        1
+      ],
+      [
+        6,
+        4,
+        1
+      ],
+      [
+        6,
+        5,
+        1
+      ],
+      [
+        6,
+        6,
+        0
+      ],
+      [
+        7,
+        0,
+        1
+      ],
+      [
+        7,
+        1,
+        1
+      ],
+      [
+        7,
+        2,
+        1
+      ],
+      [
+        7,
+        3,
+        1
+      ],
+      [
+        7,
+        4,
+        1
+      ],
+      [
+        7,
+        5,
+        1
+      ],
+      [
+        7,
+        6,
+        1
+      ],
+      [
+        7,
+        7,
+        0
+      ],
+      [
+        8,
+        0,
+        1
+      ],
+      [
+        8,
+        1,
+        1
+      ],
+      [
+        8,
+        2,
+        1
+      ],
+      [
+        8,
+        3,
+        1
+      ],
+      [
+        8,
+        4,
+        1
+      ],
+      [
+        8,
+        5,
+        1
+      ],
+      [
+        8,
+        6,
+        1
+      ],
+      [
+        8,
+        7,
+        1
+      ],
+      [
+        8,
+        8,
+        0
+      ]
+    ],
+    "detection": {
+      "matrices": 64,
+      "nullCases": 512,
+      "alternativeCases": 192,
+      "falsePositive": 0.5,
+      "falseNegative": 0,
+      "identicalHypothesisLaws": true
+    },
+    "reference_design": [
+      [
+        2,
+        0,
+        3,
+        3
+      ],
+      [
+        2,
+        1,
+        9,
+        9
+      ],
+      [
+        2,
+        2,
+        15,
+        15
+      ],
+      [
+        2,
+        3,
+        21,
+        21
+      ],
+      [
+        3,
+        0,
+        3,
+        3
+      ],
+      [
+        3,
+        1,
+        7,
+        7
+      ],
+      [
+        3,
+        2,
+        13,
+        12
+      ],
+      [
+        3,
+        3,
+        17,
+        17
+      ],
+      [
+        4,
+        0,
+        3,
+        3
+      ],
+      [
+        4,
+        1,
+        null,
+        7
+      ],
+      [
+        4,
+        2,
+        null,
+        11
+      ],
+      [
+        4,
+        3,
+        null,
+        15
+      ]
+    ],
+    "affine_original": [
+      [
+        0,
+        29.972,
+        30.483,
+        30.516
+      ],
+      [
+        1,
+        18.776,
+        19.441,
+        19.484
+      ],
+      [
+        3,
+        5.546,
+        5.851,
+        5.871
+      ],
+      [
+        6,
+        0.727,
+        0.772,
+        0.775
+      ],
+      [
+        7,
+        0.365,
+        0.388,
+        0.389
+      ]
+    ],
+    "affine_recomputed": [
+      [
+        0,
+        29.972076416015625,
+        30.483001327692595,
+        30.51594693769134
+      ],
+      [
+        1,
+        18.77617835998535,
+        19.440760396243707,
+        19.483755759252908
+      ],
+      [
+        3,
+        5.546391941606998,
+        5.851224051171656,
+        5.871314033614972
+      ],
+      [
+        6,
+        0.7274297388448758,
+        0.7721892170387434,
+        0.7751586356413376
+      ],
+      [
+        7,
+        0.3649610726057517,
+        0.3875939736498635,
+        0.3890962074833859
+      ]
+    ],
+    "pathways": [
+      [
+        1,
+        40
+      ],
+      [
+        2,
+        400
+      ],
+      [
+        4,
+        10000
+      ],
+      [
+        5,
+        32768
+      ],
+      [
+        10,
+        1048576
+      ],
+      [
+        20,
+        1048576
+      ]
+    ],
+    "instrument_bootstrap": [
+      [
+        1,
+        284,
+        1048576
+      ],
+      [
+        2,
+        1049,
+        1048576
+      ],
+      [
+        4,
+        16403,
+        1048576
+      ],
+      [
+        6,
+        262157,
+        1048576
+      ],
+      [
+        7,
+        1048586,
+        1048576
+      ]
+    ],
+    "weighted_examples": [
+      [
+        1,
+        1,
+        1,
+        1,
+        4
+      ],
+      [
+        100,
+        1,
+        1,
+        1,
+        5
+      ],
+      [
+        1,
+        100,
+        1,
+        1,
+        5
+      ],
+      [
+        1,
+        2,
+        4,
+        8,
+        15
+      ],
+      [
+        10,
+        10,
+        10,
+        1,
+        15
+      ]
+    ],
+    "score_switch": [
+      [
+        0.5,
+        0,
+        0,
+        0
+      ],
+      [
+        0.55,
+        0.010000000000000018,
+        0.050050000000000046,
+        0.010000000000000018
+      ],
+      [
+        0.6,
+        0.03999999999999998,
+        0.10079999999999997,
+        0.03999999999999998
+      ],
+      [
+        0.65,
+        0.09000000000000002,
+        0.15405000000000002,
+        0.09000000000000002
+      ],
+      [
+        0.7,
+        0.15999999999999992,
+        0.21279999999999993,
+        0.15999999999999992
+      ],
+      [
+        0.75,
+        0.25,
+        0.28125,
+        0.25
+      ],
+      [
+        0.8,
+        0.3600000000000001,
+        0.36480000000000007,
+        0.3600000000000001
+      ],
+      [
+        0.8125,
+        0.390625,
+        0.3887939453125,
+        0.3887939453125
+      ],
+      [
+        0.825,
+        0.4224999999999999,
+        0.4142531249999999,
+        0.4142531249999999
+      ],
+      [
+        0.85,
+        0.48999999999999994,
+        0.47004999999999997,
+        0.47004999999999997
+      ],
+      [
+        0.9,
+        0.6400000000000001,
+        0.6048,
+        0.6048
+      ],
+      [
+        0.95,
+        0.8099999999999998,
+        0.7780499999999999,
+        0.7780499999999999
+      ],
+      [
+        1,
+        1,
+        1,
+        1
+      ]
+    ],
+    "score_switch_example": {
+      "prior": [
+        0.390625,
+        0.3887939453125
+      ],
+      "expected": [
+        0.39125,
+        0.38952656249999995
+      ],
+      "effectivePrior": 0.3887939453125,
+      "effectiveExpected": 0.3871265625
+    },
+    "posterior_thresholds": [
+      [
+        0,
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ],
+      [
+        0.025,
+        0.47916666666666663,
+        0.47500000000000003,
+        0.475,
+        0.4770833333333333
+      ],
+      [
+        0.2,
+        0.3333333333333333,
+        0.30000000000000004,
+        0.3145833333333333,
+        0.31666666666666665
+      ],
+      [
+        0.215,
+        0.3208333333333333,
+        0.29250000000000004,
+        0.30083333333333334,
+        0.30666666666666664
+      ],
+      [
+        0.5,
+        0.08333333333333333,
+        0.15000000000000002,
+        0.11083333333333334,
+        0.11666666666666667
+      ],
+      [
+        0.785,
+        0.03583333333333333,
+        0.007500000000000007,
+        0.015833333333333328,
+        0.021666666666666667
+      ],
+      [
+        0.8,
+        0.033333333333333326,
+        0,
+        0.014583333333333327,
+        0.016666666666666663
+      ],
+      [
+        0.9,
+        0.016666666666666663,
+        0,
+        0.006249999999999996,
+        0.008333333333333331
+      ],
+      [
+        0.975,
+        0.00416666666666667,
+        0,
+        0,
+        0.002083333333333335
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "pressure_decay": [
+      [
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        2,
+        0.5,
+        0.3968502629920499,
+        0.25
+      ],
+      [
+        4,
+        0.25,
+        0.15749013123685915,
+        0.0625
+      ],
+      [
+        8,
+        0.125,
+        0.06250000000000001,
+        0.015625
+      ],
+      [
+        16,
+        0.0625,
+        0.024803141437003122,
+        0.00390625
+      ],
+      [
+        32,
+        0.03125,
+        0.009843133202303699,
+        0.0009765625
+      ]
+    ],
+    "young_exponents": [
+      [
+        1,
+        0.5,
+        1.3333333333333333
+      ],
+      [
+        1,
+        1,
+        2
+      ],
+      [
+        1,
+        1.5,
+        4
+      ],
+      [
+        1.75,
+        0.75,
+        2.8
+      ]
+    ],
+    "fourier_norm": [
+      [
+        16,
+        1.8795562826510799,
+        1.2311416233324823,
+        0.8671058186290883
+      ],
+      [
+        64,
+        2.663358908997107,
+        1.4637950560972008,
+        0.929946090912194
+      ],
+      [
+        256,
+        4.252832945157196,
+        1.7584791183173911,
+        0.9752427035123025
+      ],
+      [
+        1024,
+        6.43638031383774,
+        1.9951834476697954,
+        0.9932076734772094
+      ],
+      [
+        2048,
+        6.875809758280151,
+        2.0313795445116756,
+        0.9950450007072299
+      ]
+    ],
+    "fourier_reported": [
+      [
+        16,
+        1.879556,
+        1.231142,
+        0.867106
+      ],
+      [
+        64,
+        2.663359,
+        1.463795,
+        0.929946
+      ],
+      [
+        256,
+        4.252833,
+        1.758479,
+        0.975243
+      ],
+      [
+        1024,
+        6.43638,
+        1.995183,
+        0.993208
+      ],
+      [
+        2048,
+        6.87581,
+        2.03138,
+        0.995045
+      ]
+    ]
+  }
+}

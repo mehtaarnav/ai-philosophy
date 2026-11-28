@@ -1,0 +1,46 @@
+# Historical URL inventory
+
+Automatically extracted from the two preserved texts. Presence is not source verification; links may be stale or incomplete. Original citation widget metadata is unavailable.
+
+- https://academic.oup.com/book/5530
+- https://academic.oup.com/philmat/article/30/1/32/6372994
+- https://aclanthology.org/2024.findings-emnlp.46/
+- https://aclanthology.org/2025.acl-long.50/
+- https://aclanthology.org/2026.findings-emnlp.1571/
+- https://arxiv.org/abs/1404.4504
+- https://arxiv.org/abs/1603.05639
+- https://arxiv.org/abs/1605.03142
+- https://arxiv.org/abs/1702.08207
+- https://arxiv.org/abs/2106.04480
+- https://arxiv.org/abs/2311.08516
+- https://arxiv.org/abs/2509.01347
+- https://arxiv.org/abs/2605.22364
+- https://arxiv.org/abs/2608.26310
+- https://arxiv.org/abs/2609.17745
+- https://arxiv.org/abs/2610.08144
+- https://arxiv.org/abs/2610.41025
+- https://doi.org/10.1007/978-3-031-65633-0_17
+- https://doi.org/10.1007/s11948-020-00243-z
+- https://doi.org/10.1017/psa.2025.10160
+- https://doi.org/10.1038/s41586-024-07146-0
+- https://doi.org/10.1093/pnasnexus/pgag107
+- https://doi.org/10.1111/rssb.12167
+- https://doi.org/10.1146/annurev-control-030123-015422
+- https://doi.org/10.1207/s15516709cog1804_1
+- https://doi.org/10.3390/philosophies11060224
+- https://help.openai.com/en/articles/7260999-exporting-your-chatgpt-history-and-data
+- https://link.springer.com/article/10.1007/s11098-026-02513-1
+- https://philpapers.org/rec/PETTAG-5
+- https://pmc.ncbi.nlm.nih.gov/articles/PMC3840616/
+- https://proceedings.mlr.press/v119/misra20a.html
+- https://proceedings.mlr.press/v291/rohatgi25b.html
+- https://proceedings.mlr.press/v32/silva14.html
+- https://proceedings.mlr.press/v336/giapitzakis26a.html
+- https://proceedings.mlr.press/v97/du19b.html
+- https://www.amacad.org/publication/daedalus/philosophy-autonomous-science-ten-questions-coming-age-artificial-scientists
+- https://www.cambridge.org/core/journals/economics-and-philosophy/article/abs/norm-manipulation-norm-evasion-experimental-evidence/0E2337916CE951EC06C9DD7BD9FB9EB2
+- https://www.cambridge.org/core/journals/episteme/article/transferable-and-fixable-proofs/196B2A0EB367A15F85967DD5EB7528ED
+- https://www.cambridge.org/core/journals/episteme/article/why-doublecheck/6315B213FD85E98657D2D0C93CF9E07F
+- https://www.nature.com/articles/s41586-026-10898-6
+- https://www.sciencedirect.com/science/article/abs/pii/S0039368117302108
+- https://www.sciencedirect.com/science/article/pii/S0014292199000628

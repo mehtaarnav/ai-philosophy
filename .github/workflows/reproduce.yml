@@ -1,0 +1,22 @@
+name: Reproduction
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  numerical:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node experiments/reproduce.mjs
+      - run: git diff --exit-code -- data/reproduction-results.json
+  lean:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: leanprover/lean-action@v1
+      - run: lake env lean lean/EpistemicArchive.lean
+      - name: Reject proof placeholders
+        run: '! grep -nE "^\s*(sorry|admit|axiom)\b" lean/EpistemicArchive.lean'

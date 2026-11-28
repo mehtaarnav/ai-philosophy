@@ -1,0 +1,5 @@
+# PHASE XIV — Calibration class and fallible comparisons
+
+> Historical excerpt from the preserved conversation. Phases II–XV are summaries, not verbatim. This is not a new proof or independent verification.
+
+Monotonic polynomial degree d, m distinct categories, test identity. Exact worst-case miss q(k)=C(d,k)/C(m,k) for random k tests; adaptive expected null cost interpolates between neighboring k; arbitrary monotone m(1−δ). Known polynomial identity testing/certificate complexity. Comparisons themselves fallible: transport T_vu, calibration g_v, observed F_vu=g_v T_vu g_u^−1. Gauge transformation g'_v=g_v h_v^−1, T'=h_v T h_u^−1 leaves observations unchanged. Roundtrip holonomy nonidentity iff real composite nonidentity, but consistency not evidence individual transports preserve quantity. Robust synchronization: t corrupted edge labels, recover relative calibration iff edge connectivity≥2t+1 via majority edge-disjoint paths; standard. Proposed four architectures with hidden physical dynamics, calibration, abstractions and unreliable references; empirical corrigibility as structural observability.

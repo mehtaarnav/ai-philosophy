@@ -1,0 +1,7 @@
+name = "ai_philosophy"
+version = "0.1.0"
+defaultTargets = ["EpistemicArchive"]
+
+[[lean_lib]]
+name = "EpistemicArchive"
+srcDir = "lean"
