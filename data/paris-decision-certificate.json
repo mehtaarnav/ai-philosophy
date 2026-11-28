@@ -1,0 +1,21 @@
+{
+  "examples": [
+    {
+      "label": "low-range weighted",
+      "optimalAnchor": 1.012914869964645,
+      "optimalLogLifeWidth": 0.008013423846592788,
+      "geometricMidpointLogLifeWidth": 1.3606299927439842,
+      "fixedCurveLifeRatioBtoA": 1.224662162162162
+    },
+    {
+      "label": "high-range weighted",
+      "optimalAnchor": 1.6879914302191084,
+      "optimalLogLifeWidth": 0.20950027504890123,
+      "geometricMidpointLogLifeWidth": 0.4192584302405,
+      "fixedCurveLifeRatioBtoA": 0.6009615384615383
+    }
+  ],
+  "profilesChecked": 60,
+  "gridAnchorsChecked": 6060,
+  "slopesPerGridAnchor": 251
+}

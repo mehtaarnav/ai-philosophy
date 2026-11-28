@@ -26,3 +26,13 @@ This inventory covers all nineteen phases and later investigations as represente
 | Post-XIX B | Incomparable experiments and proper scoring | Posterior mixture and crossing curves reproduced | Scope restricted to epistemic accuracy. |
 | Post-XIX C | Revision of scoring rules | Explicit free-information rejection reproduced | No general philosophical impossibility proved. |
 | Post-XIX D | Navier–Stokes case study | Fourier norm and absorption arithmetic reproduced | No full PDE or Lean proof verified. |
+
+| XX | Architecture-relative value of detection without identification | Exact rational backward induction, brute-force policy cross-check | Model-level; ingredients classical. |
+| XXI | Empty-stadium home-advantage reconstruction | Raw-data reanalysis, permutation inference, placebo benchmarks | Single-source data; referee identities unavailable. |
+| XXII | Taste-Bench hindsight outcome labels | Published tables recomputed; harness inspected | Item-level data gated; below-chance endpoint suggestive only. |
+| XXIII | Reconciliation of XX–XXII; identification limits (C20); positive account | Exact identification analysis; certificate theorem; exact flagship-cell result; sensitivity ladder | Anti-signal mechanism has one measured instance; K2/K4 untested. |
+
+## Independent HEA follow-up (integrated 2026-11-28)
+
+- [Decision-specific fatigue measurement certificate](../raw/2026-11-28-paris-decision-certificate.md) — C21, analytical and synthetic replay.
+- [HEA rate-curve recovery](../raw/2026-11-28-hea-curve-recovery.md) — C22, executed historical source-data recovery. See [crosswalk](../audit/2026-11-28-semantic-consolidation.md) for branch-local identifiers.

@@ -13,6 +13,10 @@ jobs:
       - run: cp data/reproduction-results.json /tmp/reproduction-baseline.json
       - run: node experiments/reproduce.mjs
       - run: node experiments/check_snapshot.mjs /tmp/reproduction-baseline.json data/reproduction-results.json
+      - name: Replay Paris decision certificate
+        run: |
+          node experiments/paris_decision_certificate.mjs > /tmp/paris-decision-certificate.json
+          node experiments/check_snapshot.mjs data/paris-decision-certificate.json /tmp/paris-decision-certificate.json
   lean:
     runs-on: ubuntu-latest
     steps:
