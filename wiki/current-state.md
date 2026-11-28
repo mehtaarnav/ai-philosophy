@@ -24,3 +24,6 @@ A secondary question from the last round is now explicitly blocked: is a particu
 ## State handoff
 
 Read [contradictions](contradictions.md) and [claims](claims.md) before resuming. Use [source register](sources.md) and [scientific cases](scientific-cases.md) for actual evidence. Progress means a result that survives these tests; new diagrams, archive files and planning do not count. This wiki is intended to make that distinction durable.
+
+## 2026-11-28 update: direct published predecessor and actual audit
+Wang/Buehler's self-revising discovery systems already formalize schema-changing discovery. The broad C13 framing is not new. C14 establishes presentation dependence of an objectwise residual diagnostic; C15 reproduces and delimits an actual accepted scientific hypothesis via source aliasing, load matching, and missing Paris-rate scale. Both are useful concrete criticisms, not established breakthroughs. The strongest remaining question is how to produce a certificate of *epistemic necessity and sufficiency for a real decision*, independent of syntax and explicit about computational resources. Standard contrast estimability, causal identification and bounded decision theory are strong prior art. No further theorem about schema counts unless it improves on these.

@@ -40,3 +40,9 @@ Evidence status and originality are independent. Lean status applies only to the
 
 ## C13
 **Open research target.** A necessary or constructive condition for an intelligence to discover a missing evidential distinction not supplied by its task, with a task-relevant advantage over conventional model criticism, active learning or causal discovery. No result currently established. [Current state](current-state.md).
+
+## C14
+**Schema residual is presentation-dependent.** A fully faithful inclusion with new tagged-copy fibers and only outgoing projections yields arbitrary objectwise Kan residual at zero additional observation. This challenges intrinsic evidential-novelty interpretations, not the Kan theorem or computational benefits. Analytical; known definitional-equivalence/data-processing background. [Audit](../raw/2026-11-28-schema-residual-audit.md).
+
+## C15
+**Provenance and physical identifiability in the published HEA discovery gate.** Pooled gate reproduced; matched R=0.1 fails, R=0.7 passes; phase dummy exactly equals one source dummy, so unrestricted source effects confound phase coefficient. Paris slopes and thresholds do not identify rate scale/life. Executed independent data audit; no prospective validation, no claim the authors asserted a causal phase effect. [Audit](../raw/2026-11-28-schema-residual-audit.md), [results](../data/hea-provenance-audit.json).

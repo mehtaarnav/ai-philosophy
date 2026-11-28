@@ -15,3 +15,6 @@ AlphaProof Code motivates the distinction between verification and specification
 ## What is missing
 
 An actual scientific result where an agent's previously justified account becomes insufficient under a new task and the agent discovers the missing distinction without being told it. Success must be assessed against conventional causal/model criticism and expert baselines, not simply model output quality. See [current state](current-state.md), [verification](verification-and-specification.md), [sources](sources.md).
+
+## Schema-changing scientific AI (Wang and Buehler)
+The [primary paper](https://arxiv.org/html/2606.01444v2) already directly tackles C13's regime-revision question, so the broad framing is not novel. An independent audit reproduced its HEA gate; phase/source aliasing is exact and matched-load comparisons change the outcome. The original 2015 study reported load-ratio dependence. Schema residuals also admit redundant-tag counterexamples. See [C14](claims.md#c14), [C15](claims.md#c15), [full audit](../raw/2026-11-28-schema-residual-audit.md). Distinguish descriptive, causal and predictive claims; do not mischaracterize a prospective hypothesis as asserted causal proof.

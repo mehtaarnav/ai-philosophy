@@ -14,3 +14,6 @@ This is the page a new research agent should read before proposing another theor
 | A formally checked inequality establishes full philosophical theorem | Lean only checks the stated formal definitions and assumptions | Preserve exact statements; never promote broader prose. |
 
 Related: [claim register](claims.md), [current state](current-state.md), [normative autonomy](normative-autonomy.md), [agent coupling](agent-coupling.md), [scientific cases](scientific-cases.md), [counterfactual coherence](counterfactual-coherence.md).
+
+### Additional negative evidence
+A schema expansion can add arbitrary tagged copies and thus arbitrary unary Kan residual without acquiring new external evidence (C14). The paper's theorem remains correct. Its actual HEA example reproduces a descriptive gate, but the phase coefficient is not identifiable with unrestricted source effects (C15). A larger schema alone is not a certificate of scientific knowledge. Reopen only for a discriminating, decision-relevant claim with identified assumptions, or a resource-bounded representational benefit.

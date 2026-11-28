@@ -1,0 +1,437 @@
+{
+  "upstreamCommit": "38b2f681e87272cd505c9b2671760fc3729756c2",
+  "sourceBlob": "010dc7d497b92478838a7918bd6ce6e594761a50",
+  "rows": 22,
+  "complete": 15,
+  "base": {
+    "groups": {
+      "FCC": {
+        "n": 8,
+        "studies": [
+          "10.1016/j.intermet.2017.05.009",
+          "10.1016/j.intermet.2020.106919",
+          "10.1016/j.jallcom.2019.04.234"
+        ],
+        "medianK": 4.8,
+        "medianM": 3.1550000000000002
+      },
+      "FCC+BCC": {
+        "n": 6,
+        "studies": [
+          "10.1007/s11837-015-1563-9"
+        ],
+        "medianK": 7,
+        "medianM": 5.9
+      },
+      "BCC": {
+        "n": 1,
+        "studies": [
+          "10.1016/j.intermet.2019.04.002"
+        ],
+        "medianK": 2.5,
+        "medianM": 2.2
+      }
+    },
+    "ratioK": 1.4583333333333335,
+    "ratioM": 1.8700475435816164,
+    "pass": true
+  },
+  "allSlope": {
+    "FCC": {
+      "n": 15,
+      "studies": [
+        "10.1016/j.engfracmech.2019.106579",
+        "10.1016/j.ijfatigue.2021.106232",
+        "10.1016/j.intermet.2017.05.009",
+        "10.1016/j.intermet.2020.106919",
+        "10.1016/j.jallcom.2019.04.234"
+      ],
+      "medianK": 4.8,
+      "medianM": 2.9
+    },
+    "FCC+BCC": {
+      "n": 6,
+      "studies": [
+        "10.1007/s11837-015-1563-9"
+      ],
+      "medianK": 7,
+      "medianM": 5.9
+    },
+    "BCC": {
+      "n": 1,
+      "studies": [
+        "10.1016/j.intermet.2019.04.002"
+      ],
+      "medianK": 2.5,
+      "medianM": 2.2
+    }
+  },
+  "matched": [
+    {
+      "R": 0.1,
+      "T": 293,
+      "groups": {
+        "FCC": {
+          "n": 1,
+          "studies": [
+            "10.1016/j.intermet.2017.05.009"
+          ],
+          "medianK": 4.8,
+          "medianM": 3.5
+        },
+        "FCC+BCC": {
+          "n": 2,
+          "studies": [
+            "10.1007/s11837-015-1563-9"
+          ],
+          "medianK": 16.5,
+          "medianM": 4.15
+        },
+        "BCC": {
+          "n": 0,
+          "studies": [],
+          "medianK": null,
+          "medianM": null
+        }
+      },
+      "ratioK": 3.4375,
+      "ratioM": 1.1857142857142857,
+      "pass": false
+    },
+    {
+      "R": 0.3,
+      "T": 293,
+      "groups": {
+        "FCC": {
+          "n": 0,
+          "studies": [],
+          "medianK": null,
+          "medianM": null
+        },
+        "FCC+BCC": {
+          "n": 2,
+          "studies": [
+            "10.1007/s11837-015-1563-9"
+          ],
+          "medianK": 6,
+          "medianM": 5.9
+        },
+        "BCC": {
+          "n": 0,
+          "studies": [],
+          "medianK": null,
+          "medianM": null
+        }
+      },
+      "ratioK": null,
+      "ratioM": null,
+      "pass": null
+    },
+    {
+      "R": 0.4,
+      "T": 293,
+      "groups": {
+        "FCC": {
+          "n": 1,
+          "studies": [
+            "10.1016/j.jallcom.2019.04.234"
+          ],
+          "medianK": 2.6,
+          "medianM": 2.8
+        },
+        "FCC+BCC": {
+          "n": 0,
+          "studies": [],
+          "medianK": null,
+          "medianM": null
+        },
+        "BCC": {
+          "n": 0,
+          "studies": [],
+          "medianK": null,
+          "medianM": null
+        }
+      },
+      "ratioK": null,
+      "ratioM": null,
+      "pass": null
+    },
+    {
+      "R": 0.7,
+      "T": 293,
+      "groups": {
+        "FCC": {
+          "n": 1,
+          "studies": [
+            "10.1016/j.jallcom.2019.04.234"
+          ],
+          "medianK": 2.5,
+          "medianM": 2.6
+        },
+        "FCC+BCC": {
+          "n": 2,
+          "studies": [
+            "10.1007/s11837-015-1563-9"
+          ],
+          "medianK": 6,
+          "medianM": 20.15
+        },
+        "BCC": {
+          "n": 0,
+          "studies": [],
+          "medianK": null,
+          "medianM": null
+        }
+      },
+      "ratioK": 2.4,
+      "ratioM": 7.749999999999999,
+      "pass": true
+    }
+  ],
+  "sourcePhase": [
+    {
+      "source": "10.1007/s11837-015-1563-9",
+      "phases": [
+        "FCC+BCC"
+      ],
+      "n": 6
+    },
+    {
+      "source": "10.1016/j.intermet.2017.05.009",
+      "phases": [
+        "FCC"
+      ],
+      "n": 2
+    },
+    {
+      "source": "10.1016/j.intermet.2019.04.002",
+      "phases": [
+        "BCC"
+      ],
+      "n": 1
+    },
+    {
+      "source": "10.1016/j.intermet.2020.106919",
+      "phases": [
+        "FCC"
+      ],
+      "n": 2
+    },
+    {
+      "source": "10.1016/j.jallcom.2019.04.234",
+      "phases": [
+        "FCC"
+      ],
+      "n": 4
+    }
+  ],
+  "leaveOne": [
+    {
+      "excluded": "10.1007/s11837-015-1563-9",
+      "groups": {
+        "FCC": {
+          "n": 8,
+          "studies": [
+            "10.1016/j.intermet.2017.05.009",
+            "10.1016/j.intermet.2020.106919",
+            "10.1016/j.jallcom.2019.04.234"
+          ],
+          "medianK": 4.8,
+          "medianM": 3.1550000000000002
+        },
+        "FCC+BCC": {
+          "n": 0,
+          "studies": [],
+          "medianK": null,
+          "medianM": null
+        },
+        "BCC": {
+          "n": 1,
+          "studies": [
+            "10.1016/j.intermet.2019.04.002"
+          ],
+          "medianK": 2.5,
+          "medianM": 2.2
+        }
+      },
+      "ratioK": null,
+      "ratioM": null,
+      "pass": null
+    },
+    {
+      "excluded": "10.1016/j.intermet.2017.05.009",
+      "groups": {
+        "FCC": {
+          "n": 6,
+          "studies": [
+            "10.1016/j.intermet.2020.106919",
+            "10.1016/j.jallcom.2019.04.234"
+          ],
+          "medianK": 4.15,
+          "medianM": 2.95
+        },
+        "FCC+BCC": {
+          "n": 6,
+          "studies": [
+            "10.1007/s11837-015-1563-9"
+          ],
+          "medianK": 7,
+          "medianM": 5.9
+        },
+        "BCC": {
+          "n": 1,
+          "studies": [
+            "10.1016/j.intermet.2019.04.002"
+          ],
+          "medianK": 2.5,
+          "medianM": 2.2
+        }
+      },
+      "ratioK": 1.686746987951807,
+      "ratioM": 2,
+      "pass": true
+    },
+    {
+      "excluded": "10.1016/j.intermet.2019.04.002",
+      "groups": {
+        "FCC": {
+          "n": 8,
+          "studies": [
+            "10.1016/j.intermet.2017.05.009",
+            "10.1016/j.intermet.2020.106919",
+            "10.1016/j.jallcom.2019.04.234"
+          ],
+          "medianK": 4.8,
+          "medianM": 3.1550000000000002
+        },
+        "FCC+BCC": {
+          "n": 6,
+          "studies": [
+            "10.1007/s11837-015-1563-9"
+          ],
+          "medianK": 7,
+          "medianM": 5.9
+        },
+        "BCC": {
+          "n": 0,
+          "studies": [],
+          "medianK": null,
+          "medianM": null
+        }
+      },
+      "ratioK": 1.4583333333333335,
+      "ratioM": 1.8700475435816164,
+      "pass": true
+    },
+    {
+      "excluded": "10.1016/j.intermet.2020.106919",
+      "groups": {
+        "FCC": {
+          "n": 6,
+          "studies": [
+            "10.1016/j.intermet.2017.05.009",
+            "10.1016/j.jallcom.2019.04.234"
+          ],
+          "medianK": 4.15,
+          "medianM": 3.25
+        },
+        "FCC+BCC": {
+          "n": 6,
+          "studies": [
+            "10.1007/s11837-015-1563-9"
+          ],
+          "medianK": 7,
+          "medianM": 5.9
+        },
+        "BCC": {
+          "n": 1,
+          "studies": [
+            "10.1016/j.intermet.2019.04.002"
+          ],
+          "medianK": 2.5,
+          "medianM": 2.2
+        }
+      },
+      "ratioK": 1.686746987951807,
+      "ratioM": 1.8153846153846156,
+      "pass": true
+    },
+    {
+      "excluded": "10.1016/j.jallcom.2019.04.234",
+      "groups": {
+        "FCC": {
+          "n": 4,
+          "studies": [
+            "10.1016/j.intermet.2017.05.009",
+            "10.1016/j.intermet.2020.106919"
+          ],
+          "medianK": 5.5,
+          "medianM": 3.355
+        },
+        "FCC+BCC": {
+          "n": 6,
+          "studies": [
+            "10.1007/s11837-015-1563-9"
+          ],
+          "medianK": 7,
+          "medianM": 5.9
+        },
+        "BCC": {
+          "n": 1,
+          "studies": [
+            "10.1016/j.intermet.2019.04.002"
+          ],
+          "medianK": 2.5,
+          "medianM": 2.2
+        }
+      },
+      "ratioK": 1.2727272727272727,
+      "ratioM": 1.7585692995529063,
+      "pass": true
+    }
+  ],
+  "alias": {
+    "dualSource": "10.1007/s11837-015-1563-9",
+    "exact": true,
+    "maxDifferenceOppositePhaseEffects": 0
+  },
+  "representationInvariant": true,
+  "rateReversal": [
+    {
+      "rateA_at_K0": 0.000001,
+      "rateB_at_K0": 1e-8,
+      "ratioBtoA": 0.010708838496142594
+    },
+    {
+      "rateA_at_K0": 0.000001,
+      "rateB_at_K0": 0.0001,
+      "ratioBtoA": 107.08838496142596
+    }
+  ],
+  "residualInflation": [
+    {
+      "copies": 1,
+      "oldCardinality": 15,
+      "newResidual": 15,
+      "independentInformationBits": 0
+    },
+    {
+      "copies": 2,
+      "oldCardinality": 15,
+      "newResidual": 30,
+      "independentInformationBits": 0
+    },
+    {
+      "copies": 5,
+      "oldCardinality": 15,
+      "newResidual": 75,
+      "independentInformationBits": 0
+    },
+    {
+      "copies": 20,
+      "oldCardinality": 15,
+      "newResidual": 300,
+      "independentInformationBits": 0
+    }
+  ]
+}

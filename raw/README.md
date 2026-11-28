@@ -9,3 +9,5 @@ New material:
 - Original package hashes and source locations are in the [source register](../wiki/sources.md).
 
 External papers are linked rather than copied; their content is not assumed to be locally archived. Never silently conflate a citation with access to its complete text.
+
+- [Schema residual and HEA provenance audit](2026-11-28-schema-residual-audit.md): new dated analysis, not historical transcript; includes pinned external source and reproducible script.

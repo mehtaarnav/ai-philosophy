@@ -11,3 +11,6 @@ Initial ingest performs local target existence, wiki index coverage and claim re
 
 ## [2026-11-28] ingest | Preserve original recent experiment bundles
 Both original ZIPs were transferred as binary Git blobs, with exact SHA-1 object matches against the local files. Verification coupling: ac5dab6ab9c6d3db89c7fb48e84195835cba0297. Counterfactual coherence: af5ccbc2040a619870ff73fd36538d5c7ca0339e. This preserves scripts and recorded data without claiming fresh research execution.
+
+## [2026-11-28] research | Audit actual schema-changing scientific discovery
+Read Wang/Buehler v2 and released HEA CSV. Independently executed provenance and matched-condition checks, reproduced pooled statistics, proved exact source-phase aliasing and constructed a redundant-copy Kan diagnostic counterexample (C14–C15). Checked original dual-phase study abstract: known stress-ratio dependence. Added pinned replay code and result JSON. No new agent runs or Lean proofs. No foundational breakthrough claimed.

@@ -24,3 +24,7 @@
 - S12 [Karpathy, LLM Wiki](https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f); directly read for implementation. This is infrastructure, not philosophy research evidence.
 
 The references above reflect prior investigations and this ingest. Apart from directly inspected materials explicitly noted, this is not a fresh complete reading or bibliographic priority adjudication. Preserve source-specific uncertainty.
+
+- S13 [Wang and Buehler, self-revising discovery systems, v2](https://arxiv.org/html/2606.01444v2), directly inspected Definition 6, Propositions 4/8 and HEA case. [Pinned input table](https://github.com/lamm-mit/scienceclaw/blob/38b2f681e87272cd505c9b2671760fc3729756c2/categoryscienceclaw/HEA/hea_fcgr_summary_clean.csv); independent audit in C14–C15.
+- S14 [Seifi et al. (2015)](https://doi.org/10.1007/s11837-015-1563-9), publisher abstract directly read; already notes stress-ratio-sensitive slopes. Full paywalled text not inspected.
+- S15 [Barrett & Halvorson, Morita Equivalence](https://arxiv.org/abs/1506.04675), prior art for adding sorts without increasing theoretical content; bibliographic/abstract check, not complete reading.
