@@ -28,3 +28,12 @@ The references above reflect prior investigations and this ingest. Apart from di
 - S13 [Wang and Buehler, self-revising discovery systems, v2](https://arxiv.org/html/2606.01444v2), directly inspected Definition 6, Propositions 4/8 and HEA case. [Pinned input table](https://github.com/lamm-mit/scienceclaw/blob/38b2f681e87272cd505c9b2671760fc3729756c2/categoryscienceclaw/HEA/hea_fcgr_summary_clean.csv); independent audit in C14–C15.
 - S14 [Seifi et al. (2015)](https://doi.org/10.1007/s11837-015-1563-9), publisher abstract directly read; already notes stress-ratio-sensitive slopes. Full paywalled text not inspected.
 - S15 [Barrett & Halvorson, Morita Equivalence](https://arxiv.org/abs/1506.04675), prior art for adding sorts without increasing theoretical content; bibliographic/abstract check, not complete reading.
+
+Sources S16-S22 are reserved for the detection-value phase (separate branch).
+
+## Phase XXII (Taste-Bench hindsight evaluation)
+
+- S33 [Pan et al., The Tasteful Agent: Measuring and Improving Taste in Long-Horizon Tasks](https://arxiv.org/abs/2609.25804), v2 LaTeX e-print downloaded and read in full (body, appendices A-G, generated tables, human-review macros) 2026-11-28; all quoted prompts verbatim from source.
+- S34 [wbopan/tastebench](https://github.com/wbopan/tastebench), released evaluation harness cloned and inspected (protocol v1, scoring, per-model summary.json for all 14 models including joint two-order outcomes and position-choice counts; no per-item or per-horizon data released).
+- S35 [wenbopan/taste-bench dataset card](https://huggingface.co/datasets/wenbopan/taste-bench), public README inspected; dataset gated (HTTP 401 without token), item-level data NOT accessed. All quantitative analysis rests on published tables, which were recomputed.
+- S36 [metr-evals/malt-public](https://huggingface.co/datasets/metr-evals/malt-public), METR MALT transcript release cited by S33 as the research-trajectory source; not accessed this session.
