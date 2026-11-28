@@ -1,0 +1,60 @@
+verify: committed summary_exp1.csv marginals reproduce from tidy data: OK
+
+Experiment 1 joint outcomes under position-matching (ASSUMPTION: the
+Germination and Fungal Growth grids score the same physical well positions)
+
+cell                          both germ-only cont-only neither   phi
+B73/Long/Fungicide             0        23        25      24 -0.500
+B73/Long/No Alteration         3        15        33      21 -0.385
+B73/Long/Pre Soak              1         8        24      39 -0.187
+B73/Short/Fungicide             3        23        28      18 -0.479
+B73/Short/No Alteration        15        16        40       1 -0.573
+B73/Short/Pre Soak             14         6        50       2 -0.373
+B73/Untreated/B73 Untreated        42         0        30       0   +nan
+SB/Long/Fungicide             0        53         1      18 -0.198
+SB/Long/No Alteration         2        59         0      11 +0.072
+SB/Long/Pre Soak              7        42         8      15 -0.235
+SB/Short/Fungicide             0        72         0       0   +nan
+SB/Short/No Alteration         8        63         0       1 +0.042
+SB/Short/Pre Soak             25        18        27       2 -0.383
+SB/Untreated/Sugar Bun Untreated        69         0         3       0   +nan
+POOLED (sterilized + untreated): both=189 germ-only=398 cont-only=269 neither=152
+  pooled phi=-0.314, Fisher exact p=2.040e-23
+  contamination among germinated 189/587 = 0.3220; among non-germinated 269/421 = 0.6390
+
+Experiment 2 paired-well joint outcomes (grids share well labels; no
+assumption needed): both=5 germ-only=153 cont-only=37 neither=141
+  Fisher exact p=6.039e-07; usable wells (germinated AND uncontaminated) 153/336 = 0.4554
+  usable CL21     48/96 = 0.5000
+  usable CL22     14/96 = 0.1458
+  usable GH21/22  35/48 = 0.7292
+  usable MX21/22  56/96 = 0.5833
+
+Usable-well (germinated AND uncontaminated) scorecard, position-matched
+(ASSUMPTION-flagged; if the grids score different seed sets only the
+marginals above are identified):
+  Short/No Alteration  B73 16/72 = 0.2222 (95% Wilson 0.1417-0.3309)  SB 63/72 = 0.8750 (95% Wilson 0.7792-0.9328)  | pooled 79/144 = 0.5486 (95% Wilson 0.4671-0.6276)
+  Short/Fungicide      B73 23/72 = 0.3194 (95% Wilson 0.2233-0.4339)  SB 72/72 = 1.0000 (95% Wilson 0.9493-1.0000)  | pooled 95/144 = 0.6597 (95% Wilson 0.5791-0.7321)
+  Short/Pre Soak       B73 6/72 = 0.0833 (95% Wilson 0.0388-0.1701)  SB 18/72 = 0.2500 (95% Wilson 0.1644-0.3609)  | pooled 24/144 = 0.1667 (95% Wilson 0.1146-0.2360)
+  Long/No Alteration  B73 15/72 = 0.2083 (95% Wilson 0.1305-0.3157)  SB 59/72 = 0.8194 (95% Wilson 0.7152-0.8913)  | pooled 74/144 = 0.5139 (95% Wilson 0.4330-0.5941)
+  Long/Fungicide      B73 23/72 = 0.3194 (95% Wilson 0.2233-0.4339)  SB 53/72 = 0.7361 (95% Wilson 0.6242-0.8241)  | pooled 76/144 = 0.5278 (95% Wilson 0.4466-0.6075)
+  Long/Pre Soak       B73 8/72 = 0.1111 (95% Wilson 0.0574-0.2042)  SB 42/72 = 0.5833 (95% Wilson 0.4681-0.6901)  | pooled 50/144 = 0.3472 (95% Wilson 0.2743-0.4280)
+
+Head-to-head: Short/Fungicide vs Long/Fungicide usable wells
+  pooled 95/144 = 0.6597 vs 76/144 = 0.5278: Fisher p=0.0306
+  B73    23/72 vs 23/72: Fisher p=1.0000
+  SB     72/72 vs 53/72: Fisher p=9.72e-07
+  per-plate usable counts Short [9, 5, 9, 24, 24, 24] vs Long [6, 7, 10, 19, 18, 16]
+  plate-level exact permutation: diff +3.167 wells/plate, p=0.5000 (min attainable 0.0022)
+
+Frechet bound check: B73 usable wells need no position-matching assumption
+to be a near-tie. usable = germinated - (germinated AND contaminated);
+both is bounded by max(0, g+f-72) <= both <= min(g, f) for ANY joint
+dependence between the two outcomes:
+  B73 Short/Fungicide: germination 26, fungal 31; both in [0,26]; usable in [0,26] (well counts of 72)
+  B73 Long/Fungicide: germination 23, fungal 25; both in [0,23]; usable in [0,23] (well counts of 72)
+  under independence: E[both] = 11.2 vs 8.0 -> usable 14.8 vs 15.0
+  under position-matched negative dependence: 23 vs 23 (exact tie)
+  -> for the worst line B73 the two candidates are usable-well
+     equivalent under every parsimonious dependence model; only an
+     adversarially asymmetric unobserved dependence could separate them.
