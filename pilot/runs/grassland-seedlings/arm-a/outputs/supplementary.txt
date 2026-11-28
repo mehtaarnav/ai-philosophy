@@ -1,0 +1,36 @@
+awMPD within-species var: 655.6, between-species var (of group means): 5077.3
+between share: 0.8856464774948611
+awMPD vs survival, within-species (residualized): rho=0.07 p=0.217
+
+date-1 survival: {'C': 0.742, 'I': 0.777, 'IF': 0.772}
+conditional (dates 2-7) survival:
+ date           2      3      4      5      6      7
+treatment                                          
+C          0.668  0.644  0.594  0.567  0.547  0.537
+I          0.721  0.695  0.669  0.655  0.653  0.651
+IF         0.698  0.688  0.663  0.651  0.643  0.639
+C date1: 0.742 later attrition (2-7): 0.724
+I date1: 0.777 later attrition (2-7): 0.838
+IF date1: 0.772 later attrition (2-7): 0.828
+
+I-IF RD = +0.013, TOST p(max of one-sided) = 0.107
+stage E I-C RD=+11.0pp p=0.014
+stage E IF-C RD=+10.3pp p=0.021
+stage M I-C RD=+12.0pp p=0.009
+stage M IF-C RD=+10.1pp p=0.029
+
+Balance tests (plot level, treatment as predictor):
+  moisture: F=4.49 p=0.012
+  lightavailable: F=0.17 p=0.848
+  awMPD: F=0.18 p=0.834
+  richness: F=2.44 p=0.089
+  heightinitial: F=0.71 p=0.492
+
+Treatment x richness interaction terms:
+  C(treatment)[T.I]:richness: +0.0019 p=0.856
+  C(treatment)[T.IF]:richness: -0.0110 p=0.392
+
+Species baseline (C) survival vs leaf N: rho=-0.22 p=0.420
+Species baseline (C) survival vs SLA: rho=-0.04 p=0.884
+
+siteNMDS rows: 2606 plots matched to plotnumber: 2606

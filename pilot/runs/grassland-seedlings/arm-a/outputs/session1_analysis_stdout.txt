@@ -1,0 +1,62 @@
+/home/appuser/.local/lib/python3.12/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+/home/appuser/.local/lib/python3.12/site-packages/statsmodels/genmod/generalized_linear_model.py:1486: SingularMatrixWarning: The design matrix is rank-deficient. The model parameters are not uniquely determined.
+  wls_results = wls_model.fit(method=wls_method2)
+[ok] all 6 input hashes match the locked preregistration manifest
+== Survival by census date ==
+
+treatment      C      I     IF
+date                          
+1          0.742  0.777  0.772
+2          0.668  0.721  0.698
+3          0.644  0.695  0.688
+4          0.594  0.669  0.663
+5          0.567  0.655  0.651
+6          0.547  0.653  0.643
+7          0.537  0.651  0.639
+
+== Primary analysis ==
+
+treatment C: 270/503 = 0.537
+treatment I: 327/502 = 0.651
+treatment IF: 322/504 = 0.639
+
+Primary GLM (plot-level binomial, species+stage+covariate adjusted, HC1 SE):
+                    Coef.  Std.Err.      z  P>|z|  [0.025  0.975]
+C(treatment)[T.I]  0.4607    0.1750 2.6322 0.0085  0.1177  0.8038
+C(treatment)[T.IF] 0.4262    0.1721 2.4765 0.0133  0.0889  0.7636
+Planned contrasts (log OR, 95% CI, Wald z):
+  I vs C (log OR): +0.461 [+0.118, +0.804] OR=1.59 [1.12, 2.23] z=2.63 p=0.008484
+  IF vs C (log OR): +0.426 [+0.089, +0.764] OR=1.53 [1.09, 2.15] z=2.48 p=0.01327
+  I vs IF (log OR): +0.035 [-0.304, +0.373] OR=1.04 [0.74, 1.45] z=0.20 p=0.8418
+Risk difference C(treatment)[T.I]: +8.9 pp (se 3.2, p=0.005123)
+Risk difference C(treatment)[T.IF]: +7.6 pp (se 3.1, p=0.01407)
+GEE plant-level (plot exchangeable) treatment terms:
+  C(treatment)[T.I]: b=+0.662 se=0.163 OR=1.94 p=4.963e-05
+  C(treatment)[T.IF]: b=+0.587 se=0.157 OR=1.80 p=0.0001762
+
+== Heterogeneity ==
+
+Treatment x functional-group interaction:
+  C(treatment)[T.I]:C(functional)[T.grass]: -0.039 p=0.9133
+  C(treatment)[T.IF]:C(functional)[T.grass]: -0.258 p=0.4742
+
+Per-species I-C delta: median +0.138, positive in 12/16 species, sign-test p=0.07681
+
+== Traits ==
+
+Species-level insecticide effect (logOR I vs C) vs traits (Spearman):
+  SLA: rho=-0.48 p=0.057 n=16
+  N: rho=-0.55 p=0.028 n=16
+  P: rho=-0.41 p=0.112 n=16
+  LDMC: rho=+0.02 p=0.953 n=16
+  seed_mass: rho=-0.23 p=0.389 n=16
+  height: rho=+0.46 p=0.077 n=16
+  leaf_area: rho=-0.18 p=0.513 n=16
+
+== Community covariates ==
+
+  plot richness vs plot survival: rho=+0.17 p=0.00496
+  plot awMPD vs plot survival: rho=-0.45 p=9.25e-16
+  plot moisture vs plot survival: rho=+0.04 p=0.453
+  plot light vs plot survival: rho=+0.06 p=0.339
