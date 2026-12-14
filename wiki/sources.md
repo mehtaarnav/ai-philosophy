@@ -74,3 +74,9 @@ Sources S16–S22 refer to the detection-value phase; independent HEA sources fo
 
 - S42 [Heng Guo, Counterexamples to negative correlation in the random-cluster model for 0 <= q < 1](https://hexagonmath.org/2611.01368v1) (Hexagon preprint 2611.01368v1, 2026), full PDF read; the preprint's own provenance note states AI-generated content not checked by any human, which motivated the independent exact verification in C23. All printed constants quoted in C23 were recomputed exactly, not trusted.
 - R10 [Stage-1 raw analysis](../raw/2026-12-14-guo-witness-stage1.md); code in `mehtaarnav/arboreal-gas-correlation`, `stage1/` directory, branch `vibe/stage1-guo-calibration-cf3758`, commit `511a9dc` (push blocked at session scope; hash recorded as provenance).
+
+## Covariance campaign Stage 2 (2026-12-17)
+
+- S43 [E. Çiçeksiz, V. Ravichandran, Negative Correlation for Forests and the q<1 Random-Cluster Model](https://arxiv.org/abs/2610.00549) (arXiv:2610.00549, 2026), abstract and statement-level content read; Lemma 3.1, Prop 3.2 and Cor. 3.3 used as the prior-art boundary for L1, Thms 1.4-1.5 for the large-fugacity boundary.
+- S44 [Physics Commons, frontier-arboreal-gas-correlation solution #782 (Bo Chen)](https://physicscommons.org) — negative covariance whenever the marked endpoints form a vertex cover, arbitrary non-bipartite core, unbounded size; boundary condition for witness search.
+- R11 [Stage-2 raw analysis and research ledger](../raw/2026-12-17-fp63-stage2-structural.md); exact code in [experiments/fp63_stage2](../experiments/fp63_stage2/README.md) (self-contained, `fractions.Fraction`).
